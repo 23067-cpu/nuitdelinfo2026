@@ -2,16 +2,16 @@
   {
     "team": "Test TMMF",
     "repo": "Haingue/test-nuitdelinfo2026",
-    "score": 73.8,
+    "score": 73.87,
     "breakdown": {
       "qualite": 55,
       "pente": 0.0,
       "resilience": 10,
-      "heijunka": 8.8,
+      "heijunka": 8.87,
       "bonus_malus": 0.0
     },
     "eligible": true,
-    "timestamp": "2026-11-30T21:38:33.121889+00:00",
+    "timestamp": "2026-11-30T22:53:23.544884+00:00",
     "details": {
       "measures": {
         "coverage": "98.0",
@@ -21,9 +21,9 @@
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 31,
+      "commits": 33,
       "window_start": "2026-10-29T16:00:00+01:00",
-      "recoveries": 5,
+      "recoveries": 6,
       "identity": {
         "ok": true,
         "expected_hash": "f777344e1a1ef7c4b7f0c9180ade11ec4f0464ca740ce56ccb56942e18a64399",
@@ -70,7 +70,7 @@
       "bonus_malus": -5.0
     },
     "eligible": false,
-    "timestamp": "2026-11-30T21:38:35.288832+00:00",
+    "timestamp": "2026-11-30T22:53:25.277316+00:00",
     "details": {
       "measures": {},
       "commits": 1,

@@ -9,11 +9,31 @@
       "resilience": 10,
       "heijunka": 8.8,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-11-30T22:53:23.544849+00:00",
+      "scoring_version": 2,
+      "total": 73.87,
+      "qualite": 55,
+      "pente": 0.0,
+      "resilience": 10,
+      "heijunka": 8.87,
+      "bonus_malus": 0.0
     }
   ],
   "Kadoc": [
     {
       "ts": "2026-11-30T21:38:35.288819+00:00",
+      "scoring_version": 2,
+      "total": -5.0,
+      "qualite": 0,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": -0.0,
+      "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-11-30T22:53:25.277304+00:00",
       "scoring_version": 2,
       "total": -5.0,
       "qualite": 0,
