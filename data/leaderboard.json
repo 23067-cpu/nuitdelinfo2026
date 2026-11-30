@@ -11,7 +11,7 @@
       "bonus_malus": 0.0
     },
     "eligible": true,
-    "timestamp": "2026-11-29T18:07:47.489030+00:00",
+    "timestamp": "2026-11-30T00:13:09.990238+00:00",
     "details": {
       "measures": {
         "coverage": "98.0",
@@ -70,7 +70,7 @@
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-11-29T18:07:40.994166+00:00",
+    "timestamp": "2026-11-30T00:13:04.498105+00:00",
     "details": {
       "measures": {},
       "commits": 11,
