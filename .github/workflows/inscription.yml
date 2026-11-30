@@ -112,7 +112,7 @@ jobs:
       - name: Générer le fichier d'équipe
         run: |
           mkdir -p teams
-          cat > "teams/${{ steps.form.outputs.slug }}.yml" <<'YML'
+          cat > "teams/${{ steps.form.outputs.slug }}.yml" <<YML
           # TPS Challenge — fichier d'équipe généré automatiquement
           # Équipe : ${{ steps.form.outputs.team-name }}
           # Repo   : ${{ steps.form.outputs.repo-full }}
@@ -132,18 +132,15 @@ jobs:
             issues: read
           jobs:
             tps-challenge:
-              uses: __QUALITY_WORKFLOW_REF__
+              uses: $QUALITY_WORKFLOW_REF
               with:
                 team-name: "${{ steps.form.outputs.team-name }}"
                 identity-hash: "$IDENTITY_HASH"
                 sonar-org: "${{ steps.form.outputs.sonar-org }}"
               secrets:
-                SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+                SONAR_TOKEN: ${{ '${{ secrets.SONAR_TOKEN }}' }}
           # === FIN DU FICHIER D'APPEL ===
           YML
-          # Remplacer les variables dynamiques qui doivent être interprétées
-          sed -i "s|__QUALITY_WORKFLOW_REF__|$QUALITY_WORKFLOW_REF|" "teams/${{ steps.form.outputs.slug }}.yml"
-          sed -i "s/\$IDENTITY_HASH/$IDENTITY_HASH/" "teams/${{ steps.form.outputs.slug }}.yml"
 
       # ---------------------------------------------------------
       # 6. Committer et répondre dans l'issue
