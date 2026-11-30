@@ -140,7 +140,7 @@ jobs:
                 SONAR_TOKEN: @{{ secrets.SONAR_TOKEN }}@
           # === FIN DU FICHIER D'APPEL ===
           EOF
-          sed -i "s|@{|${|" "teams/${{ steps.form.outputs.slug }}.yml"
+          sed -i "s|@{|\$\{|" "teams/${{ steps.form.outputs.slug }}.yml"
           sed -i "s|}@|}|" "teams/${{ steps.form.outputs.slug }}.yml"
 
       # ---------------------------------------------------------
