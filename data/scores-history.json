@@ -1,6 +1,176 @@
 {
   "Test TMMF": [
     {
+      "ts": "2026-11-05T22:08:27.791869+00:00",
+      "scoring_version": 2,
+      "total": 63.77,
+      "qualite": 53.77,
+      "pente": 0.0,
+      "resilience": 10.0,
+      "heijunka": 0.0,
+      "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-11-05T22:13:54.248047+00:00",
+      "scoring_version": 2,
+      "total": 72.26,
+      "qualite": 53.77,
+      "pente": 0.0,
+      "resilience": 10.0,
+      "heijunka": 8.49,
+      "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-11-05T21:34:26.618344+00:00",
+      "scoring_version": 2,
+      "total": 91.44,
+      "qualite": 53.77,
+      "pente": 19.18,
+      "resilience": 10.0,
+      "heijunka": 8.49,
+      "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-11-05T22:19:47.984857+00:00",
+      "scoring_version": 2,
+      "total": 72.26,
+      "qualite": 53.77,
+      "pente": 0.0,
+      "resilience": 10.0,
+      "heijunka": 8.49,
+      "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-11-05T23:16:52.992922+00:00",
+      "scoring_version": 2,
+      "total": 32.69,
+      "qualite": 29.05,
+      "pente": 0,
+      "resilience": 10.0,
+      "heijunka": 8.64,
+      "bonus_malus": -15.0
+    },
+    {
+      "ts": "2026-11-05T23:53:15.928792+00:00",
+      "scoring_version": 2,
+      "total": 28.64,
+      "qualite": 25.0,
+      "pente": 0,
+      "resilience": 10.0,
+      "heijunka": 8.64,
+      "bonus_malus": -15.0
+    },
+    {
+      "ts": "2026-11-06T03:31:27.101491+00:00",
+      "scoring_version": 2,
+      "total": 36.97,
+      "qualite": 33.33,
+      "pente": 0,
+      "resilience": 10.0,
+      "heijunka": 8.64,
+      "bonus_malus": -15.0
+    },
+    {
+      "ts": "2026-11-06T11:31:58.203943+00:00",
+      "scoring_version": 2,
+      "total": 41.97,
+      "qualite": 33.33,
+      "pente": 0,
+      "resilience": 10.0,
+      "heijunka": 8.64,
+      "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-11-14T20:29:07.906202+00:00",
+      "scoring_version": 2,
+      "total": 41.7,
+      "qualite": 32.87,
+      "pente": 0,
+      "resilience": 10.0,
+      "heijunka": 8.83,
+      "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-11-15T00:08:50.360480+00:00",
+      "scoring_version": 2,
+      "total": 36.7,
+      "qualite": 32.87,
+      "pente": 0,
+      "resilience": 10.0,
+      "heijunka": 8.83,
+      "bonus_malus": -15.0
+    },
+    {
+      "ts": "2026-11-15T06:30:06.857828+00:00",
+      "scoring_version": 2,
+      "total": 36.7,
+      "qualite": 32.87,
+      "pente": 0,
+      "resilience": 10.0,
+      "heijunka": 8.83,
+      "bonus_malus": -15.0
+    },
+    {
+      "ts": "2026-11-15T14:15:31.592264+00:00",
+      "scoring_version": 2,
+      "total": 41.7,
+      "qualite": 32.87,
+      "pente": 0,
+      "resilience": 10.0,
+      "heijunka": 8.83,
+      "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-11-15T19:54:00.838750+00:00",
+      "scoring_version": 2,
+      "total": 41.7,
+      "qualite": 32.87,
+      "pente": 0,
+      "resilience": 10.0,
+      "heijunka": 8.83,
+      "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-11-15T23:45:21.919355+00:00",
+      "scoring_version": 2,
+      "total": 41.7,
+      "qualite": 32.87,
+      "pente": 0,
+      "resilience": 10.0,
+      "heijunka": 8.83,
+      "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-11-16T22:58:30.463862+00:00",
+      "scoring_version": 2,
+      "total": 74.62,
+      "qualite": 55,
+      "pente": 0.82,
+      "resilience": 10,
+      "heijunka": 8.8,
+      "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-11-16T23:45:04.456828+00:00",
+      "scoring_version": 2,
+      "total": 74.62,
+      "qualite": 55,
+      "pente": 0.82,
+      "resilience": 10,
+      "heijunka": 8.8,
+      "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-11-22T00:06:06.521297+00:00",
+      "scoring_version": 2,
+      "total": 74.62,
+      "qualite": 55,
+      "pente": 0.82,
+      "resilience": 10,
+      "heijunka": 8.8,
+      "bonus_malus": 0.0
+    },
+    {
       "ts": "2026-11-30T21:38:33.121877+00:00",
       "scoring_version": 2,
       "total": 73.8,
