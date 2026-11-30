@@ -1,0 +1,26 @@
+# Équipe : Bardouche
+# Repo   : Barba-bidule/public_atelier_floral
+team-name: "Bardouche"
+repo: "Barba-bidule/public_atelier_floral"
+identity-hash: "2d460c27e1997553a3b7034b2d05b40fc1811ecf7454250f012afc72b35e3e18"
+sonar-org: "Barba-bidule_public_atelier_floral"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "Bardouche"
+      identity-hash: "2d460c27e1997553a3b7034b2d05b40fc1811ecf7454250f012afc72b35e3e18"
+      sonar-org: "Barba-bidule_public_atelier_floral"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
