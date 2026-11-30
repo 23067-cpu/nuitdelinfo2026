@@ -2,6 +2,10 @@ name: TPS Challenge — Usine Qualité
 
 on:
   workflow_call:
+    secrets:
+      SONAR_TOKEN:
+        description: 'A SonarCloud access token passed from the caller workflow'
+        required: true
     inputs:
       team-name:
         description: "Nom de l'équipe (doit correspondre à l'issue d'inscription)"
