@@ -24,7 +24,7 @@ Trois acteurs, deux repos, zéro serveur :
                                               Leaderboard public
 ```
 
-- **Repos des équipes** : code + fichier d'appel + secret `SONAR_TOKEN`. Rien d'autre à configurer.
+- **Repos des équipes** : code + fichier d'appel (avec transmission explicite de `SONAR_TOKEN`) + secret `SONAR_TOKEN`. Rien d'autre à configurer. **⚠️ Ne pas utiliser `secrets: inherit`** (risque de sécurité).
 - **Repo du défi** : toute la mécanique. Les équipes ne peuvent modifier aucune règle : elles appellent un workflow _réutilisable_ pointé sur ce repo (tag `v1`), dont la logique vit ici.
 
 ## 2. Les composants
@@ -42,7 +42,7 @@ Trois acteurs, deux repos, zéro serveur :
 
 1. **Inscription** — l'équipe ouvre une issue (formulaire) avec nom d'équipe + URL du repo.
 2. **Bot** — vérifie le repo (public, existant, non déjà inscrit), récupère son `repository_id`, calcule l'empreinte `SHA-256(repository_id + team-name + IDENTITY_SALT)`, génère `teams/<slug>.yml` (métadonnées + bloc d'appel délimité), committe, et répond dans l'issue avec le bloc d'appel à copier **tel quel**.
-3. **Setup équipe** — copie le bloc dans `.github/workflows/appeler-tps-challenge.yml`, crée son compte SonarCloud, ajoute le secret `SONAR_TOKEN`.
+3. **Setup équipe** — copie le bloc dans `.github/workflows/appeler-tps-challenge.yml` (avec `secrets: SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}`), crée son compte SonarCloud, ajoute le secret `SONAR_TOKEN`.
 4. **À chaque push sur `main`** — `quality.yml` s'exécute dans le contexte du repo équipe :
 
 - _conformité_ : slug → `teams/<slug>.yml`, empreinte d'entrée == empreinte enregistrée, fichier d'appel == bloc extrait (hash SHA-256, byte pour byte) ;

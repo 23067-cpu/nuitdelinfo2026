@@ -26,9 +26,14 @@ Vous n'allez pas seulement développer une application. Vous allez construire un
 ## 📋 Comment participer
 
 1. Créez un **repository GitHub public** pour votre projet d'équipe.
-2. Ajoutez le fichier d'appel du workflow Toyota **sans le modifier** (template fourni, 3 lignes, `uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1`).
+2. Ajoutez le fichier d'appel du workflow Toyota **sans le modifier** (template fourni, `uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1`). **Important** : le fichier doit transmettre explicitement le secret `SONAR_TOKEN` (ne pas utiliser `secrets: inherit`).
 3. Ouvrez une **issue d'inscription** sur notre repo du défi avec le template prévu (nom d'équipe + URL du repo).
 4. À chaque push sur `main`, notre usine exécute les tests déclarés (Java/Maven ou Gradle, Python/pytest, Node.js), puis mesure la qualité avec SonarCloud (gate, maintenabilité, sécurité, couverture) et audite les dépendances. Les tests exécutés servent de garde-fou CI; les points de couverture proviennent de SonarCloud.
+   **⚠️ Configuration requise** : Votre fichier d'appel doit inclure la transmission explicite du secret :
+   ```yaml
+   secrets:
+     SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+   ```
 5. Suivez le [**leaderboard en direct**](https://haingue.github.io/nuitdelinfo2026/) (mis à jour toutes les 15 minutes) sur la page du défi.
 
 ---
@@ -93,6 +98,12 @@ Votre workflow d'appel lance un scan SonarCloud à chaque push. Celui-ci s'authe
 2. ⚠️ **Une seule personne par équipe fait ceci : le PROPRIÉTAIRE du repository** (celui ou celle qui l'a créé). Dans SonarCloud, choisissez **« Import repository from GitHub »** et sélectionnez votre repo. Notez la **clé de votre organisation** : elle apparaît dans l'URL (`sonarcloud.io/VOTRE-CLE`). ⚠️ **Ce n'est pas forcément votre login GitHub** (SonarCloud peut utiliser votre display name) — reportez la valeur exacte de l'URL dans votre issue d'inscription.
 3. Générez un token : _Mon compte → Sécurité → Generate token_ (droits : _Analyze projects_).
 4. Ajoutez-le comme secret dans votre repo GitHub : _Settings → Secrets and variables → Actions → New repository secret_, nommé **`SONAR_TOKEN`**. Ne le partagez jamais, ne le committez jamais.
+5. **⚠️ Transmission du secret** : Dans votre fichier d'appel, utilisez **exclusivement** :
+   ```yaml
+   secrets:
+     SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+   ```
+   **Ne pas utiliser `secrets: inherit`** (risque de sécurité : exposition de tous vos secrets).
 
 > 💡 Vous n'avez **rien d'autre à configurer** : la clé de projet et les exclusions de scan sont déduites automatiquement par le workflow Toyota ; votre organisation SonarCloud est celle déclarée à l'inscription. Votre token ne sert qu'à authentifier le scan de **votre** repository.
 >

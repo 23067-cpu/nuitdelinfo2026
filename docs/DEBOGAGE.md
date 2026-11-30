@@ -50,6 +50,20 @@ Ouvrez l'onglet **Actions** de votre repo → cliquez sur la run `TPS Challenge 
 - **Cause** : le secret `SONAR_TOKEN` est absent, expiré, ou n'a pas les droits sur le projet.
 - **À faire** : sur sonarcloud.io → _Mon compte → Sécurité_ → générez un token (_Analyze projects_) → dans votre repo GitHub : Settings → Secrets and variables → Actions → New repository secret → nom **`SONAR_TOKEN`** (exactement, en majuscules). Relancez.
 
+### ❌ `SONAR_TOKEN absent` ou `secret not found`
+
+- **Cause (fréquente)** : votre fichier d'appel utilise `secrets: inherit` **au lieu de transmettre explicitement le secret**. GitHub Actions ne transmet alors **aucun secret** au workflow réutilisable.
+- **À faire** : dans votre fichier `.github/workflows/appeler-tps-challenge.yml`, remplacez :
+  ```yaml
+  secrets: inherit
+  ```
+  par :
+  ```yaml
+  secrets:
+    SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+  ```
+  **⚠️ `secrets: inherit` est une mauvaise pratique** : elle expose **tous vos secrets** au workflow appelé, pas seulement `SONAR_TOKEN`. Utilisez toujours la transmission explicite.
+
 ### ❌ `SONAR_TOKEN invalide ou expiré` / `Error status returned by url [https://api.sonarcloud.io/...]: 403`
 
 - **Cause** : le secret `SONAR_TOKEN` contient un token rejeté par SonarCloud (invalide, expiré, révoqué, ou copié avec des espaces/retours à la ligne). Le scanner le présente dès son démarrage à `api.sonarcloud.io`, d'où un 403 avant même l'analyse.

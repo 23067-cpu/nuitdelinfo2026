@@ -5,6 +5,9 @@
 #    (il contient votre team-name et votre empreinte d'identité).
 #    TOUTE modification de ce fichier entraîne la disqualification :
 #    son intégrité est vérifiée par hash SHA-256 à chaque exécution.
+#
+# ⚠️ SÉCURITÉ : Utilisez EXCLUSIVEMENT la transmission explicite du secret
+#    (ne pas utiliser `secrets: inherit` qui expose tous vos secrets).
 
 name: "TPS Challenge — Appel de l'usine qualité"
 
