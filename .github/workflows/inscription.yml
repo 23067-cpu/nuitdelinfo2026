@@ -137,7 +137,8 @@ jobs:
                 team-name: "${{ steps.form.outputs.team-name }}"
                 identity-hash: "$IDENTITY_HASH"
                 sonar-org: "${{ steps.form.outputs.sonar-org }}"
-              secrets: inherit
+              secrets:
+                SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
           # === FIN DU FICHIER D'APPEL ===
           YML
 

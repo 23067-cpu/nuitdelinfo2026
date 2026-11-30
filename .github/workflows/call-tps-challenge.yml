@@ -26,4 +26,5 @@ jobs:
     with:
       team-name: "REMPLACER_PAR_LE_NOM_DE_VOTRE_EQUIPE"
       identity-hash: "REMPLACER_PAR_LEMPREINTE_FOURNIE_A_LINSCRIPTION"
-    secrets: inherit
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
