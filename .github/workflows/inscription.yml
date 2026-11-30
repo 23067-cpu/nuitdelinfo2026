@@ -112,8 +112,7 @@ jobs:
       - name: Générer le fichier d'équipe
         run: |
           mkdir -p teams
-          cat > "teams/${{ steps.form.outputs.slug }}.yml" <<YML
-          # TPS Challenge — fichier d'équipe généré automatiquement
+          cat > "teams/${{ steps.form.outputs.slug }}.yml" <<EOF
           # Équipe : ${{ steps.form.outputs.team-name }}
           # Repo   : ${{ steps.form.outputs.repo-full }}
           team-name: "${{ steps.form.outputs.team-name }}"
@@ -140,8 +139,7 @@ jobs:
               secrets:
                 SONAR_TOKEN: -{{ secrets.SONAR_TOKEN }}
           # === FIN DU FICHIER D'APPEL ===
-          YML
-
+          EOF
           sed -i "s|-{|${|" "teams/${{ steps.form.outputs.slug }}.yml"
 
       # ---------------------------------------------------------
