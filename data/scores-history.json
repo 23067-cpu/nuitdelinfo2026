@@ -189,6 +189,16 @@
       "resilience": 10,
       "heijunka": 8.87,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-01T10:12:09.268494+00:00",
+      "scoring_version": 2,
+      "total": 74.69,
+      "qualite": 55,
+      "pente": 0.82,
+      "resilience": 10,
+      "heijunka": 8.87,
+      "bonus_malus": 0.0
     }
   ],
   "Kadoc": [
@@ -211,6 +221,28 @@
       "resilience": 0.0,
       "heijunka": -0.0,
       "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-01T10:12:11.984232+00:00",
+      "scoring_version": 2,
+      "total": -5.0,
+      "qualite": 0,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": -0.0,
+      "bonus_malus": -5.0
+    }
+  ],
+  "Bardouche": [
+    {
+      "ts": "2026-12-01T10:12:18.090523+00:00",
+      "scoring_version": 2,
+      "total": 1.36,
+      "qualite": 0,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 8.86,
+      "bonus_malus": -10.0
     }
   ]
 }

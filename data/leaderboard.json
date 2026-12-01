@@ -2,16 +2,16 @@
   {
     "team": "Test TMMF",
     "repo": "Haingue/test-nuitdelinfo2026",
-    "score": 73.87,
+    "score": 74.69,
     "breakdown": {
       "qualite": 55,
-      "pente": 0.0,
+      "pente": 0.82,
       "resilience": 10,
       "heijunka": 8.87,
       "bonus_malus": 0.0
     },
     "eligible": true,
-    "timestamp": "2026-11-30T22:53:23.544884+00:00",
+    "timestamp": "2026-12-01T10:12:09.268505+00:00",
     "details": {
       "measures": {
         "coverage": "98.0",
@@ -59,6 +59,58 @@
     "rank": 1
   },
   {
+    "team": "Bardouche",
+    "repo": "Barba-bidule/public_atelier_floral",
+    "score": 1.36,
+    "breakdown": {
+      "qualite": 0,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 8.86,
+      "bonus_malus": -10.0
+    },
+    "eligible": false,
+    "timestamp": "2026-12-01T10:12:18.090530+00:00",
+    "details": {
+      "measures": {},
+      "commits": 18,
+      "window_start": "2026-10-29T16:00:00+01:00",
+      "recoveries": 1,
+      "identity": {
+        "ok": true,
+        "expected_hash": "2d460c27e1997553a3b7034b2d05b40fc1811ecf7454250f012afc72b35e3e18",
+        "repo_id": 1468005414,
+        "created_at": "2026-11-22T21:28:56Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 1,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Java (/__w/public_atelier_floral/public_atelier_floral/backend)"
+      },
+      "quality_breakdown": {
+        "gate": 0,
+        "maintainability": 0,
+        "maintainability_rating": null,
+        "security": 0,
+        "security_rating": null,
+        "coverage": 0,
+        "coverage_percent": null,
+        "technical_debt_minutes": null,
+        "technical_debt_ratio_percent": null,
+        "code_smells": null,
+        "supply_chain": 0,
+        "total": 0
+      },
+      "supply_chain": {
+        "critical": -1,
+        "high": -1
+      }
+    },
+    "rank": 2
+  },
+  {
     "team": "Kadoc",
     "repo": "LucasMouraDeOliveira/test-nuitdelinfo",
     "score": -5.0,
@@ -70,7 +122,7 @@
       "bonus_malus": -5.0
     },
     "eligible": false,
-    "timestamp": "2026-11-30T22:53:25.277316+00:00",
+    "timestamp": "2026-12-01T10:12:11.984240+00:00",
     "details": {
       "measures": {},
       "commits": 1,
@@ -108,6 +160,6 @@
         "high": -1
       }
     },
-    "rank": 2
+    "rank": 3
   }
 ]
