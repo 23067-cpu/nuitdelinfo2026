@@ -117,7 +117,7 @@ def main() -> int:
     if not expected_org:
         error("Fichier d'équipe invalide (organisation SonarCloud absente).")
         return 1
-    if args.sonar_org != expected_org:
+    if args.sonar_org.lower() != expected_org.lower():
         error("Clé d'organisation SonarCloud invalide pour cette équipe.")
         return 1
     notice("Empreinte d'identité + organisation SonarCloud conformes ✔")
