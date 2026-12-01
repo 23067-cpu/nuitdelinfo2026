@@ -22,7 +22,8 @@ from urllib.request import Request, urlopen
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
-from quality_factory.utils.github import error, notice
+from utils.github import error, notice
+from utils.string_utils import StringUtils
 
 
 def fetch(url: str, token: str = "") -> str:
@@ -117,7 +118,7 @@ def main() -> int:
     if not expected_org:
         error("Fichier d'équipe invalide (organisation SonarCloud absente).")
         return 1
-    if args.sonar_org.lower() != expected_org.lower():
+    if StringUtils.equals_ignore_case(args.sonar_org, expected_org) is False:
         error("Clé d'organisation SonarCloud invalide pour cette équipe.")
         return 1
     notice("Empreinte d'identité + organisation SonarCloud conformes ✔")

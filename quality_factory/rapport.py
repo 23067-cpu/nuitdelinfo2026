@@ -14,6 +14,8 @@ from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import urlopen
 
+from utils.string_utils import ( StringUtils )
+
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
 from quality_factory.utils.github import append_summary
@@ -32,7 +34,7 @@ def fetch_team_score(challenge_repo: str, team_repo: str):
     for entry in leaderboard:
         if (
             isinstance(entry, dict)
-            and entry.get("repo") == team_repo
+            and StringUtils.equals_ignore_case(entry.get("repo"), team_repo)
             and isinstance(entry.get("score"), (int, float))
             and not isinstance(entry.get("score"), bool)
         ):
