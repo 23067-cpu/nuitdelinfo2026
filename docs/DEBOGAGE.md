@@ -52,17 +52,15 @@ Ouvrez l'onglet **Actions** de votre repo → cliquez sur la run `TPS Challenge 
 
 ### ❌ `SONAR_TOKEN absent` ou `secret not found`
 
-- **Cause (fréquente)** : votre fichier d'appel utilise `secrets: inherit` **au lieu de transmettre explicitement le secret**. GitHub Actions ne transmet alors **aucun secret** au workflow réutilisable.
-- **À faire** : dans votre fichier `.github/workflows/appeler-tps-challenge.yml`, remplacez :
-  ```yaml
-  secrets: inherit
-  ```
-  par :
-  ```yaml
-  secrets:
-    SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
-  ```
-  **⚠️ `secrets: inherit` est une mauvaise pratique** : elle expose **tous vos secrets** au workflow appelé, pas seulement `SONAR_TOKEN`. Utilisez toujours la transmission explicite.
+- **Cause (fréquente)** : votre `secrets` n'est pas présent dans votre repository.
+- **À faire** : vérifiez vos `secrets` comme expliqué dans l'énoncé.
+
+  > Normalement la version généré lors de votre inscription est valide:
+  >
+  > ```yaml
+  > secrets:
+  >   SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+  > ```
 
 ### ❌ `SONAR_TOKEN invalide ou expiré` / `Error status returned by url [https://api.sonarcloud.io/...]: 403`
 
@@ -114,7 +112,7 @@ Trivy en mode `fs` vérifie les dépendances/manifests pour les CVE et recherche
 
 ## 🏥 Demander de l'aide
 
-Ouvrez une issue sur le repo du défi avec :
+Ouvrez une [issue sur le repo du défi](https://github.com/Haingue/nuitdelinfo2026/issues/new?template=entraide.yml) avec :
 
 - le **lien de votre run** GitHub Actions (onglet Actions → votre run → copiez l'URL) ;
 - le **nom exact de l'étape** qui échoue ;
