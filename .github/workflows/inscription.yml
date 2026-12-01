@@ -173,8 +173,8 @@ jobs:
             awk 'f && /^# === FIN DU FICHIER/{exit} f{print} /^# === FICHIER D.APPEL/{f=1}' "teams/${SLUG}.yml"
             echo '```'
             echo ""
-            echo '2. Créez votre token SonarCloud et ajoutez-le en secret `SONAR_TOKEN` dans votre repo (cf. l''énoncé du défi).'
-            echo '3. Poussez sur `main` : l''usine qualité démarre automatiquement.'
+            echo '2. Créez votre token SonarCloud et ajoutez-le en secret `SONAR_TOKEN` dans votre repo (cf. l'\''énoncé du défi).'
+            echo '3. Poussez sur `main` : l'\''usine qualité démarre automatiquement.'
             echo '4. Suivez votre progression sur le leaderboard ! 🏭'
             echo ""
             echo '⚠️ **Ne modifiez jamais ce fichier** : son intégrité est vérifiée par hash à chaque exécution.'
