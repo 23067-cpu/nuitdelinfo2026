@@ -131,12 +131,62 @@ JaCoCo est intégré : le workflow génère le rapport XML automatiquement lors 
 
 ## 🔑 Procédure SonarCloud (obligatoire)
 
-Votre workflow lance un scan SonarCloud à chaque push, authentifié par **votre** token :
+Votre workflow lance un scan SonarCloud à chaque push, authentifié par **votre** token. Voici la procédure complète, étape par étape, avec les liens directs :
 
-1. **Créez un compte** sur [sonarcloud.io](https://sonarcloud.io) avec votre compte GitHub.
-2. ⚠️ **Une seule personne par équipe : le propriétaire du repository.** Dans SonarCloud, choisissez **« Import repository from GitHub »**, sélectionnez votre repo, et notez la **clé de votre organisation** (visible dans l'URL : `sonarcloud.io/VOTRE-CLE`). ⚠️ Ce n'est pas forcément votre login GitHub — reportez la valeur exacte de l'URL.
-3. **Générez un access token** : [My account → Access tokens](https://sonarcloud.io/account/access-tokens).
-4. **Ajoutez-le comme secret GitHub** : `Settings → Secrets and variables → Actions → New repository secret`, nommé **`SONAR_TOKEN`**. Ne le partagez jamais, ne le committez jamais.
+### 1. Créer un compte SonarCloud
+
+Rendez-vous sur [sonarcloud.io/login](https://sonarcloud.io/login) et connectez-vous **avec votre compte GitHub** (gratuit).
+
+### 2. Importer votre repository (une seule personne par équipe)
+
+⚠️ **Seul le propriétaire du repository GitHub effectue cette étape.**
+
+- Dans SonarCloud, choisissez **« Import repository from GitHub »** et sélectionnez votre repo.
+- Notez la **clé de votre organisation** : elle apparaît dans l'URL (`sonarcloud.io/VOTRE-CLE`).
+- 🔗 Retrouvez-la à tout moment ici : [Liste de vos organisations SonarCloud](https://sonarcloud.io/account/organizations) (colonne « key »).
+- ⚠️ Ce n'est pas forcément votre login GitHub (SonarCloud peut utiliser votre display name) — reportez la valeur exacte de l'URL.
+
+### 3. Générer un access token
+
+- Allez sur [My account → Access tokens](https://sonarcloud.io/account/access-tokens).
+- Cliquez sur **« Generate token »**, donnez-lui un nom (ex. `nuitdelinfo2026`), copiez la valeur générée.
+
+### 4. Enregistrer le token dans GitHub
+
+Dans votre repository GitHub :
+
+```
+Settings → Secrets and variables → Actions → New repository secret
+```
+
+- Nom : **`SONAR_TOKEN`**
+- Valeur : le token copié à l'étape 3
+
+⚠️ Ne le partagez jamais, ne le committez jamais dans le code.
+
+### 5. Déclarer votre organisation dans l'inscription
+
+Ouvrez l'[issue d'inscription](https://github.com/Haingue/nuitdelinfo2026/issues/new?template=inscription.yml) et remplissez :
+
+| Champ | Valeur |
+| ----- | ------ |
+| Titre / Nom de votre équipe | nom de votre équipe |
+| URL de votre repository GitHub public | `https://github.com/...` |
+| Clé de votre organisation SonarCloud | la clé notée à l'étape 2 |
+
+Cochez la case de confirmation.
+
+---
+
+### 🔗 Récapitulatif des liens utiles
+
+| Action | Lien |
+| ------ | ---- |
+| Se connecter / créer un compte SonarCloud | [sonarcloud.io/login](https://sonarcloud.io/login) |
+| Voir mes organisations SonarCloud | [sonarcloud.io/account/organizations](https://sonarcloud.io/account/organizations) |
+| Générer un access token | [sonarcloud.io/account/access-tokens](https://sonarcloud.io/account/access-tokens) |
+| S'inscrire au défi (issue) | [github.com/Haingue/nuitdelinfo2026/issues/new](https://github.com/Haingue/nuitdelinfo2026/issues/new?template=inscription.yml) |
+| Leaderboard en direct | [haingue.github.io/nuitdelinfo2026](https://haingue.github.io/nuitdelinfo2026/) |
 
 > 💡 Rien d'autre à configurer : la clé de projet et les exclusions sont déduites automatiquement par le workflow Toyota.
 >
