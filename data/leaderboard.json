@@ -1,64 +1,5 @@
 [
   {
-    "team": "Test TMMF",
-    "repo": "Haingue/test-nuitdelinfo2026",
-    "score": 74.82,
-    "breakdown": {
-      "qualite": 55,
-      "pente": 0.82,
-      "resilience": 10,
-      "heijunka": 9.0,
-      "bonus_malus": 0.0
-    },
-    "eligible": true,
-    "timestamp": "2026-12-02T23:42:44.500759+00:00",
-    "details": {
-      "measures": {
-        "coverage": "77.7",
-        "code_smells": "0",
-        "security_rating": "1.0",
-        "sqale_debt_ratio": "0.0",
-        "sqale_index": "0",
-        "sqale_rating": "1.0"
-      },
-      "commits": 34,
-      "window_start": "2026-10-29T16:00:00+01:00",
-      "recoveries": 6,
-      "identity": {
-        "ok": true,
-        "expected_hash": "f777344e1a1ef7c4b7f0c9180ade11ec4f0464ca740ce56ccb56942e18a64399",
-        "repo_id": 1439081138,
-        "created_at": "2026-10-29T23:54:25Z"
-      },
-      "tests": {
-        "status": "passed",
-        "detected": 3,
-        "failed": 0,
-        "failed_tests": 0,
-        "frameworks": "Python (pytest /__w/test-nuitdelinfo2026/test-nuitdelinfo2026/game-of-life-py), Java (/__w/test-nuitdelinfo2026/test-nuitdelinfo2026/fizzbuzz), Node (/__w/test-nuitdelinfo2026/test-nuitdelinfo2026/game-of-life)"
-      },
-      "quality_breakdown": {
-        "gate": 20,
-        "maintainability": 15,
-        "maintainability_rating": "A",
-        "security": 10,
-        "security_rating": "A",
-        "coverage": 10,
-        "coverage_percent": 77.7,
-        "technical_debt_minutes": 0.0,
-        "technical_debt_ratio_percent": 0.0,
-        "code_smells": 0.0,
-        "supply_chain": 0,
-        "total": 55
-      },
-      "supply_chain": {
-        "critical": -1,
-        "high": -1
-      }
-    },
-    "rank": 1
-  },
-  {
     "team": "X-Mind",
     "repo": "ghassenellili/ndi-2026-toyota-tps",
     "score": 72.04,
@@ -70,7 +11,7 @@
       "bonus_malus": 0.0
     },
     "eligible": false,
-    "timestamp": "2026-12-02T23:42:33.986585+00:00",
+    "timestamp": "2026-12-02T23:52:25.314673+00:00",
     "details": {
       "measures": {
         "coverage": "100.0",
@@ -115,7 +56,7 @@
         "high": 0
       }
     },
-    "rank": 2
+    "rank": 1
   },
   {
     "team": "Barba-bidule",
@@ -129,7 +70,7 @@
       "bonus_malus": 0.0
     },
     "eligible": true,
-    "timestamp": "2026-12-02T23:42:38.913291+00:00",
+    "timestamp": "2026-12-02T23:52:29.808525+00:00",
     "details": {
       "measures": {
         "coverage": "50.9",
@@ -174,7 +115,7 @@
         "high": -1
       }
     },
-    "rank": 3
+    "rank": 2
   },
   {
     "team": "Barbidule",
@@ -188,7 +129,7 @@
       "bonus_malus": 0.0
     },
     "eligible": true,
-    "timestamp": "2026-12-02T23:42:53.984891+00:00",
+    "timestamp": "2026-12-02T23:52:42.669087+00:00",
     "details": {
       "measures": {
         "coverage": "50.9",
@@ -233,6 +174,65 @@
         "high": -1
       }
     },
+    "rank": 3
+  },
+  {
+    "team": "Test TMMF",
+    "repo": "Haingue/test-nuitdelinfo2026",
+    "score": 44.0,
+    "breakdown": {
+      "qualite": 35,
+      "pente": 0,
+      "resilience": 10,
+      "heijunka": 9.0,
+      "bonus_malus": -10.0
+    },
+    "eligible": false,
+    "timestamp": "2026-12-02T23:52:35.503143+00:00",
+    "details": {
+      "measures": {
+        "coverage": "78.7",
+        "code_smells": "0",
+        "security_rating": "1.0",
+        "sqale_debt_ratio": "0.0",
+        "sqale_index": "0",
+        "sqale_rating": "1.0"
+      },
+      "commits": 34,
+      "window_start": "2026-10-29T16:00:00+01:00",
+      "recoveries": 7,
+      "identity": {
+        "ok": true,
+        "expected_hash": "f777344e1a1ef7c4b7f0c9180ade11ec4f0464ca740ce56ccb56942e18a64399",
+        "repo_id": 1439081138,
+        "created_at": "2026-10-29T23:54:25Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 3,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Python (pytest /__w/test-nuitdelinfo2026/test-nuitdelinfo2026/game-of-life-py), Java (/__w/test-nuitdelinfo2026/test-nuitdelinfo2026/fizzbuzz), Node (/__w/test-nuitdelinfo2026/test-nuitdelinfo2026/game-of-life)"
+      },
+      "quality_breakdown": {
+        "gate": 0,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 10,
+        "security_rating": "A",
+        "coverage": 10,
+        "coverage_percent": 78.7,
+        "technical_debt_minutes": 0.0,
+        "technical_debt_ratio_percent": 0.0,
+        "code_smells": 0.0,
+        "supply_chain": 0,
+        "total": 35
+      },
+      "supply_chain": {
+        "critical": -1,
+        "high": -1
+      }
+    },
     "rank": 4
   },
   {
@@ -247,7 +247,7 @@
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-02T23:42:47.553943+00:00",
+    "timestamp": "2026-12-02T23:52:38.420209+00:00",
     "details": {
       "measures": {
         "code_smells": "0",
