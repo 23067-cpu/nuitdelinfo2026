@@ -1,0 +1,26 @@
+# Équipe : hardCoded
+# Repo   : hamdi-glissa/TOYOTA-project
+team-name: "hardCoded"
+repo: "hamdi-glissa/TOYOTA-project"
+identity-hash: "219a3839d6c85cea05f84164cfbbfab13500797b39be18ff97ee1c92fb03c414"
+sonar-org: "hamdi-glissa"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "hardCoded"
+      identity-hash: "219a3839d6c85cea05f84164cfbbfab13500797b39be18ff97ee1c92fb03c414"
+      sonar-org: "hamdi-glissa"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
