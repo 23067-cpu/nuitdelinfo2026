@@ -25,22 +25,17 @@ Vous n'allez pas seulement développer une application. Vous allez construire un
 
 ## 📋 Comment participer
 
-1. Créez un **repository GitHub public** pour votre projet d'équipe.
-2. Créer un compte SonarCloud (c'est gratuit) via ce lien: [Login / Signup to SonarCloud](https://sonarcloud.io/login)
-3. Enregistrer votre `access token` SonarCloud dans **les secrets de votre repository GitHub**
-   1. Générez votre access token SonarCloud depuis [ce lien](https://sonarcloud.io/account/access-tokens)
-   2. Placer votre token dans les secret de votre repository
-      `Settings > Secrets and variable > Repository secret > New`
-4. Ouvrez une **issue de type inscription** sur notre notre repo du défi ([cliquez sur ce lien pour vous y rendre directement](https://github.com/Haingue/nuitdelinfo2026/issues/new?template=inscription.yml)).
-   1. Saisissez le nom de votre équipe dans le _"Titre"_ et le champs _"Nom de votre équipe"_
-   2. Saisisser l'**url** de votre repository GitHub dans _"URL de votre repository GitHub public"_
-   3. Saisisser la **key** de votre organisation SonarCloud dans _"Clé de votre organisation SonarCloud"_
-      1. Cliquez sur ce lien et connectez vous: [Liste de vos organisations](https://sonarcloud.io/account/organizations)
-      2. Vous devriez voir votre organisation, la colonne key est l'identifiant de votre organisation
-   4. Cochez la case de confirmation
-5. Ajoutez le fichier d'appel du workflow Toyota **sans le modifier** (template fourni lors de l'inscription).
-6. À chaque push sur `main`, notre usine exécute les tests déclarés (Java/Maven ou Gradle, Python/pytest, JavaScript/Vitest), puis mesure la qualité avec SonarCloud (gate, maintenabilité, sécurité, couverture) et audite les dépendances. Les tests exécutés servent de garde-fou CI; les points de couverture proviennent de SonarCloud.
-7. Suivez le [**leaderboard en direct**](https://haingue.github.io/nuitdelinfo2026/) (mis à jour toutes les 15 minutes) sur la page du défi.
+1. **Créez un repository GitHub public** pour votre équipe.
+2. **Inscrivez-vous** via [ce lien](https://github.com/Haingue/nuitdelinfo2026/issues/new?template=inscription.yml) (issue d'inscription) avec :
+   - le nom de votre équipe,
+   - l'URL de votre repository,
+   - la clé de votre organisation SonarCloud (voir [Procédure SonarCloud](#-procédure-sonarcloud-obligatoire)).
+3. **Ajoutez le workflow généré** lors de votre inscription (fichier fourni dans l'issue, à copier tel quel dans `.github/workflows/`).
+4. **Configurez votre token SonarCloud** dans les secrets GitHub (voir [Procédure SonarCloud](#-procédure-sonarcloud-obligatoire)).
+5. **Poussez sur `main`** : notre usine exécute vos tests, mesure la qualité avec SonarCloud et audite vos dépendances.
+6. **Suivez le [leaderboard en direct](https://haingue.github.io/nuitdelinfo2026/)** (mis à jour toutes les 15 minutes).
+
+👉 Détails techniques : [Stack conseillée](#-stack-conseillée) · [Procédure SonarCloud](#-procédure-sonarcloud-obligatoire) · [Détails du scoring](#-détails-du-scoring)
 
 ---
 
@@ -56,27 +51,25 @@ Vous n'allez pas seulement développer une application. Vous allez construire un
 | Couverture de tests (≥ 60 % = 10 pts, sinon proportionnelle) | 10     |
 | Zéro vulnérabilité critique ou haute dans les dépendances    | 5      |
 
-La note de maintenabilité est calculée depuis le rating SonarCloud (`sqale_rating`, dérivé de la dette technique) : A = 15, B = 10, C = 5, D/E = 0. Le calculateur normalise les valeurs Sonar `1.0` à `5.0` (respectivement A à E). La dette technique, son ratio et les code smells sont également affichés dans le détail qualité. La couverture Sonar est proportionnelle jusqu'à 60 %; les tests exécutés par la CI ne donnent pas de points supplémentaires.
-
-La couverture affichée par SonarCloud est importée depuis un rapport produit pendant la CI : JaCoCo XML pour Maven/Gradle, Cobertura XML via `pytest-cov` pour Python et LCOV via Vitest pour Node.js. Pour Vitest, ajoutez `@vitest/coverage-v8` dans les `devDependencies` à la même version que Vitest; le workflow ajoute les options de couverture au script `test` et transmet le rapport LCOV à SonarCloud. Sans rapport généré, SonarCloud ne peut pas calculer la couverture.
-
 ### B. Kaizen — votre trajectoire — 40 pts
 
-| Critère                                                                             | Points |
-| ----------------------------------------------------------------------------------- | ------ |
-| **Pente de progression** : écart entre votre premier et votre dernier score qualité | 20     |
-| **Résilience (Jidoka)** : chaque Quality Gate rouge redressé au vert compte         | 10     |
-| **Heijunka** : régularité de vos commits au fil de la nuit (pas de rush final)      | 10     |
+| Critère                                                                     | Points |
+| --------------------------------------------------------------------------- | ------ |
+| **Pente de progression** : écart entre votre premier et dernier score total | 20     |
+| **Résilience (Jidoka)** : chaque Quality Gate rouge ramené au vert          | 10     |
+| **Heijunka** : régularité des commits sur toute la nuit (pas de rush final) | 10     |
 
 ### C. Bonus & malus
 
-|                                                           | Points  |
-| --------------------------------------------------------- | ------- |
-| 🟢 Jamais laissé un Quality Gate rouge plus de 30 minutes | **+5**  |
-| 🟢 Régression corrigée dans le commit suivant             | **+3**  |
-| 🔴 Dernier scan en régression par rapport au précédent    | **−5**  |
-| 🔴 Quality Gate rouge à la fin de la nuit                 | **−10** |
-| 🔴 Projet hors sujet du theme général                     | **−50** |
+|                                                        | Points  |
+| ------------------------------------------------------ | ------- |
+| 🟢 Aucun Quality Gate rouge resté plus de 30 minutes   | **+5**  |
+| 🟢 Régression corrigée dans le commit suivant          | **+3**  |
+| 🔴 Dernier scan en régression par rapport au précédent | **−5**  |
+| 🔴 Quality Gate rouge à la fin de la nuit              | **−10** |
+| 🔴 Projet hors sujet du thème général                  | **−50** |
+
+👉 [Détails du calcul de chaque critère](#-détails-du-scoring)
 
 ---
 
@@ -85,30 +78,95 @@ La couverture affichée par SonarCloud est importée depuis un rapport produit p
 Votre projet est évalué uniquement si **toutes** ces conditions sont respectées :
 
 1. **Repo public** sur GitHub, accessible dès votre inscription jusqu'à la clôture.
-2. **Workflow d'appel strictement conforme** au template fourni : toute modification, exclusion de fichiers ou contournement du scan entraîne la disqualification. Le paramétrage du scan (exclusions, seuils) est contrôlé par notre workflow — pas par vous.
+2. **Workflow d'appel strictement conforme** au fichier généré lors de votre inscription : toute modification entraîne la disqualification.
 3. **Branche `main` protégée** : le merge est bloqué si le Quality Gate est rouge.
-4. **Minimum de 20 commits** sur la nuit, pour que votre trajectoire Kaizen ait un sens.
-5. **Scan sur l'intégralité du code** du repository : les paramètres d'exclusion du projet SonarCloud sont vérifiés via l'API.
-6. **Token SonarCloud propre à l'équipe** : chaque équipe crée son compte SonarCloud, déclare son organisation et génère un token d'analyse (voir procédure ci-dessous).
-7. **Empreinte d'identité** : votre fichier d'appel contient l'empreinte d'identité générée à votre inscription ; elle lie votre équipe à votre repository. Une empreinte qui ne correspond pas au repo scanné entraîne la disqualification.
-8. Un **seuil de score minimum** (fixé par Toyota après analyse des résultats) conditionne le classement final.
+4. **Minimum de 20 commits** sur la nuit.
+5. **Scan sur l'intégralité du code** : aucune exclusion de fichiers dans SonarCloud.
+6. **Token SonarCloud propre à l'équipe** (voir [Procédure SonarCloud](#-procédure-sonarcloud-obligatoire)).
+7. **Empreinte d'identité** générée à l'inscription et embarquée dans votre workflow : elle lie votre équipe à votre repository.
 
-💡 **Astuce** : commencez dès le premier commit par des garde-fous stricts (lint, tests, gate). Un projet modulaire, testé et propre dès le départ a une trajectoire plus lisible qu'un projet corrigé dans la dernière heure.
+💡 **Astuce** : commencez dès le premier commit avec des garde-fous stricts (lint, tests, gate). Un projet propre dès le départ a une trajectoire plus lisible.
 
 ---
 
-## 🔑 Procédure — Token SonarCloud (obligatoire)
+## 🛠️ Stack conseillée
 
-Votre workflow d'appel lance un scan SonarCloud à chaque push. Celui-ci s'authentifie avec **votre** token :
+Notre workflow détecte automatiquement votre stack et lance les tests correspondants. Trois familles sont supportées :
 
-1. Créez un compte sur [sonarcloud.io](https://sonarcloud.io) avec votre compte GitHub.
-2. ⚠️ **Une seule personne par équipe fait ceci : le PROPRIÉTAIRE du repository** (celui ou celle qui l'a créé). Dans SonarCloud, choisissez **« Import repository from GitHub »** et sélectionnez votre repo. Notez la **clé de votre organisation** : elle apparaît dans l'URL (`sonarcloud.io/VOTRE-CLE`). ⚠️ **Ce n'est pas forcément votre login GitHub** (SonarCloud peut utiliser votre display name) — reportez la valeur exacte de l'URL dans votre issue d'inscription.
-3. Générez un access token : [_Mon compte → My account → Access tokens_](https://sonarcloud.io/account/access-tokens).
-4. Ajoutez-le comme secret dans votre repo GitHub : _Settings → Secrets and variables → Actions → New repository secret_, nommé **`SONAR_TOKEN`**. Ne le partagez jamais, ne le committez jamais.
+| Stack                                       | Tests                         | Rapport de couverture pour SonarCloud |
+| ------------------------------------------- | ----------------------------- | ------------------------------------- |
+| **Java** (Maven ou Gradle, ex. Spring Boot) | `mvn test` / `./gradlew test` | JaCoCo XML (généré automatiquement)   |
+| **JavaScript / TypeScript** (Node.js)       | Vitest                        | LCOV via `@vitest/coverage-v8`        |
+| **Python**                                  | `pytest`                      | Cobertura XML via `pytest-cov`        |
 
-> 💡 Vous n'avez **rien d'autre à configurer** : la clé de projet et les exclusions de scan sont déduites automatiquement par le workflow Toyota ; votre organisation SonarCloud est celle déclarée à l'inscription. Votre token ne sert qu'à authentifier le scan de **votre** repository.
+### JavaScript / TypeScript avec Vitest
+
+Ajoutez `@vitest/coverage-v8` dans vos `devDependencies` **à la même version que Vitest** :
+
+```json
+{
+  "devDependencies": {
+    "vitest": "^2.1.0",
+    "@vitest/coverage-v8": "^2.1.0"
+  }
+}
+```
+
+Le workflow ajoute automatiquement les options de couverture au script `test` et transmet le rapport LCOV à SonarCloud. **Sans rapport généré, SonarCloud ne peut pas calculer votre couverture.**
+
+### Python avec pytest
+
+Installez `pytest-cov` et générez un rapport Cobertura :
+
+```bash
+pip install pytest-cov
+pytest --cov=. --cov-report=xml:coverage.xml
+```
+
+### Java avec Maven / Gradle
+
+JaCoCo est intégré : le workflow génère le rapport XML automatiquement lors du build.
+
+---
+
+## 🔑 Procédure SonarCloud (obligatoire)
+
+Votre workflow lance un scan SonarCloud à chaque push, authentifié par **votre** token :
+
+1. **Créez un compte** sur [sonarcloud.io](https://sonarcloud.io) avec votre compte GitHub.
+2. ⚠️ **Une seule personne par équipe : le propriétaire du repository.** Dans SonarCloud, choisissez **« Import repository from GitHub »**, sélectionnez votre repo, et notez la **clé de votre organisation** (visible dans l'URL : `sonarcloud.io/VOTRE-CLE`). ⚠️ Ce n'est pas forcément votre login GitHub — reportez la valeur exacte de l'URL.
+3. **Générez un access token** : [My account → Access tokens](https://sonarcloud.io/account/access-tokens).
+4. **Ajoutez-le comme secret GitHub** : `Settings → Secrets and variables → Actions → New repository secret`, nommé **`SONAR_TOKEN`**. Ne le partagez jamais, ne le committez jamais.
+
+> 💡 Rien d'autre à configurer : la clé de projet et les exclusions sont déduites automatiquement par le workflow Toyota.
 >
-> 👥 **Travail en équipe** : les autres membres ne créent ni repo ni organisation SonarCloud — ils sont ajoutés en **collaborateurs** du repo GitHub (_Settings → Collaborators_) et poussent normalement. Le scoring analyse le repo et les commits de **toute** l'équipe.
+> 👥 **Travail en équipe** : les autres membres sont ajoutés comme **collaborateurs** du repo GitHub (`Settings → Collaborators`). Le scoring analyse les commits de toute l'équipe.
+
+---
+
+## 📊 Détails du scoring
+
+### Qualité à la livraison (60 pts)
+
+- **Quality Gate (20 pts)** : SonarCloud Quality Gate vert sur le dernier scan de `main`.
+- **Maintenabilité (15 pts)** : note SonarCloud `sqale_rating` (dette technique), normalisée de 1.0 (A) à 5.0 (E) → A = 15, B = 10, C = 5, D/E = 0.
+- **Sécurité (10 pts)** : note SonarCloud sécurité → A = 10, B = 6, C = 3, D/E = 0.
+- **Couverture (10 pts)** : couverture SonarCloud proportionnelle jusqu'à 60 % (≥ 60 % = 10 pts). Les tests exécutés par la CI servent de garde-fou mais ne rapportent pas de points.
+- **Dépendances (5 pts)** : zéro vulnérabilité critique ou haute détectée dans l'audit des dépendances au dernier scan.
+
+### Kaizen — trajectoire (40 pts)
+
+- **Pente de progression (20 pts)** : différence entre votre **score total final** et votre **score total au premier scan** de la nuit. Plus vous progressez, plus vous marquez.
+- **Résilience / Jidoka (10 pts)** : chaque fois qu'un Quality Gate passé au rouge est ramené au vert, vous marquez des points.
+- **Heijunka (10 pts)** : régularité de la distribution de vos commits sur les 8 heures de la nuit. Un rythme constant vaut mieux qu'un pic final.
+
+### Bonus & malus
+
+- **+5 pts** : aucun Quality Gate rouge n'est resté bloqué plus de 30 minutes consécutives.
+- **+3 pts** : une régression détectée au scan N est corrigée au scan N+1 (commit suivant).
+- **−5 pts** : le dernier scan de la nuit est en régression par rapport au scan précédent.
+- **−10 pts** : Quality Gate rouge au dernier scan de la nuit.
+- **−50 pts** : projet hors sujet du thème général annoncé pour cette édition.
 
 ---
 
