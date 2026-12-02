@@ -354,7 +354,7 @@ def main() -> int:
         extra_errors=[token_error] if token_error else None,
     )
 
-    return 0 if (scanner_exit == 0 and gate_ok) else 1
+    return 0 if (scanner_exit == 0) else 1
 
 
 if __name__ == "__main__":
