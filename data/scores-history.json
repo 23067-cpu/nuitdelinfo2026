@@ -229,6 +229,40 @@
       "resilience": 10,
       "heijunka": 8.87,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-02T08:00:01.261343+00:00",
+      "scoring_version": 2,
+      "total": 74.69,
+      "qualite": 55,
+      "pente": 0.82,
+      "resilience": 10,
+      "heijunka": 8.87,
+      "bonus_malus": 0.0
+    }
+  ],
+  "Barba-bidule": [
+    {
+      "ts": "2026-12-02T07:59:54.125236+00:00",
+      "scoring_version": 2,
+      "total": 60.49,
+      "qualite": 46.48,
+      "pente": 0.0,
+      "resilience": 5.0,
+      "heijunka": 9.01,
+      "bonus_malus": 0.0
+    }
+  ],
+  "Barbidule": [
+    {
+      "ts": "2026-12-02T08:00:07.155039+00:00",
+      "scoring_version": 2,
+      "total": 60.49,
+      "qualite": 46.48,
+      "pente": 0.0,
+      "resilience": 5.0,
+      "heijunka": 9.01,
+      "bonus_malus": 0.0
     }
   ]
 }
