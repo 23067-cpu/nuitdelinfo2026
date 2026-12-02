@@ -79,13 +79,13 @@ jobs:
     container:
       image: ghcr.io/haingue/quality_factory:latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0 # historique complet pour la trajectoire Kaizen
 
       - name: Récupérer les rapports de couverture (tests)
         if: always()
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         continue-on-error: true
         with:
           name: coverage-reports
@@ -115,7 +115,7 @@ jobs:
 
       - name: Télécharger le rapport d'analyse SonarCloud (JSON)
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: sonar-analysis-report
           path: sonar-analysis/report.json
@@ -133,7 +133,7 @@ jobs:
     outputs:
       status: ${{ steps.run-tests.outputs.status }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Détecter et exécuter les suites Java/Python/Node
         id: run-tests
@@ -147,14 +147,14 @@ jobs:
             --temp-dir "${RUNNER_TEMP:-/tmp}" \
             --verbose
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: test-results
           path: test-results.json
           if-no-files-found: error
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: coverage-reports
@@ -179,12 +179,12 @@ jobs:
       critical: ${{ steps.metrics.outputs.critical }}
       high: ${{ steps.metrics.outputs.high }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Cache Maven (~/.m2) pour la pré-résolution
         # Recommandé par Trivy : évite de re-télécharger depuis Maven Central à
         # chaque run (les IP partagées des runners se font bloquer en 429).
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.m2/repository
           key: quality-m2-${{ hashFiles('**/pom.xml') }}
@@ -201,7 +201,7 @@ jobs:
             --workspace "$GITHUB_WORKSPACE" \
             --report "$GITHUB_WORKSPACE/trivy-report.json"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: trivy-report
           path: trivy-report.json
@@ -219,7 +219,7 @@ jobs:
     outputs:
       commits: ${{ steps.metrics.outputs.commits }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
@@ -234,7 +234,7 @@ jobs:
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           python3 /quality_factory/rythme.py --workspace "$GITHUB_WORKSPACE"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: heijunka-history
           path: artefact/commit-history.csv
