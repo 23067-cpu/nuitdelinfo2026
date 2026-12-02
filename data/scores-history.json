@@ -239,11 +239,31 @@
       "resilience": 10,
       "heijunka": 8.87,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-02T23:42:44.500750+00:00",
+      "scoring_version": 2,
+      "total": 74.82,
+      "qualite": 55,
+      "pente": 0.82,
+      "resilience": 10,
+      "heijunka": 9.0,
+      "bonus_malus": 0.0
     }
   ],
   "Barba-bidule": [
     {
       "ts": "2026-12-02T07:59:54.125236+00:00",
+      "scoring_version": 2,
+      "total": 60.49,
+      "qualite": 46.48,
+      "pente": 0.0,
+      "resilience": 5.0,
+      "heijunka": 9.01,
+      "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-02T23:42:38.913279+00:00",
       "scoring_version": 2,
       "total": 60.49,
       "qualite": 46.48,
@@ -263,6 +283,40 @@
       "resilience": 5.0,
       "heijunka": 9.01,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-02T23:42:53.984882+00:00",
+      "scoring_version": 2,
+      "total": 60.49,
+      "qualite": 46.48,
+      "pente": 0.0,
+      "resilience": 5.0,
+      "heijunka": 9.01,
+      "bonus_malus": 0.0
+    }
+  ],
+  "X-Mind": [
+    {
+      "ts": "2026-12-02T23:42:33.986576+00:00",
+      "scoring_version": 2,
+      "total": 72.04,
+      "qualite": 60,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.54,
+      "bonus_malus": 0.0
+    }
+  ],
+  "hardCoded": [
+    {
+      "ts": "2026-12-02T23:42:47.553937+00:00",
+      "scoring_version": 2,
+      "total": 18.0,
+      "qualite": 18,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 10.0,
+      "bonus_malus": -10.0
     }
   ]
 }
