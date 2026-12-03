@@ -11,7 +11,7 @@
       "bonus_malus": 0.0
     },
     "eligible": false,
-    "timestamp": "2026-12-02T23:52:25.314673+00:00",
+    "timestamp": "2026-12-03T10:07:04.556512+00:00",
     "details": {
       "measures": {
         "coverage": "100.0",
@@ -59,6 +59,65 @@
     "rank": 1
   },
   {
+    "team": "Amadeus",
+    "repo": "amadeus-squad/defi-principal",
+    "score": 65.04,
+    "breakdown": {
+      "qualite": 53,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.54,
+      "bonus_malus": 0.0
+    },
+    "eligible": false,
+    "timestamp": "2026-12-03T10:07:26.745001+00:00",
+    "details": {
+      "measures": {
+        "coverage": "100.0",
+        "code_smells": "0",
+        "security_rating": "3.0",
+        "sqale_debt_ratio": "0.0",
+        "sqale_index": "0",
+        "sqale_rating": "1.0"
+      },
+      "commits": 8,
+      "window_start": "2026-10-29T16:00:00+01:00",
+      "recoveries": 1,
+      "identity": {
+        "ok": true,
+        "expected_hash": "ffdd26b4fa874ac6350fdefe493f8a8b629ef60beeaf72f67b9414178f1187f2",
+        "repo_id": 1481597642,
+        "created_at": "2026-12-03T03:31:22Z"
+      },
+      "tests": {
+        "status": "passed",
+        "detected": 1,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": "Node (/__w/defi-principal/defi-principal)"
+      },
+      "quality_breakdown": {
+        "gate": 20,
+        "maintainability": 15,
+        "maintainability_rating": "A",
+        "security": 3,
+        "security_rating": "C",
+        "coverage": 10,
+        "coverage_percent": 100.0,
+        "technical_debt_minutes": 0.0,
+        "technical_debt_ratio_percent": 0.0,
+        "code_smells": 0.0,
+        "supply_chain": 5,
+        "total": 53
+      },
+      "supply_chain": {
+        "critical": 0,
+        "high": 0
+      }
+    },
+    "rank": 2
+  },
+  {
     "team": "Barba-bidule",
     "repo": "Barba-bidule/public_atelier_floral",
     "score": 60.49,
@@ -70,7 +129,7 @@
       "bonus_malus": 0.0
     },
     "eligible": true,
-    "timestamp": "2026-12-02T23:52:29.808525+00:00",
+    "timestamp": "2026-12-03T10:07:11.887394+00:00",
     "details": {
       "measures": {
         "coverage": "50.9",
@@ -115,7 +174,7 @@
         "high": -1
       }
     },
-    "rank": 2
+    "rank": 3
   },
   {
     "team": "Barbidule",
@@ -129,7 +188,7 @@
       "bonus_malus": 0.0
     },
     "eligible": true,
-    "timestamp": "2026-12-02T23:52:42.669087+00:00",
+    "timestamp": "2026-12-03T10:07:41.175291+00:00",
     "details": {
       "measures": {
         "coverage": "50.9",
@@ -174,21 +233,21 @@
         "high": -1
       }
     },
-    "rank": 3
+    "rank": 4
   },
   {
     "team": "Test TMMF",
     "repo": "Haingue/test-nuitdelinfo2026",
-    "score": 44.0,
+    "score": 39.0,
     "breakdown": {
       "qualite": 35,
       "pente": 0,
       "resilience": 10,
       "heijunka": 9.0,
-      "bonus_malus": -10.0
+      "bonus_malus": -15.0
     },
     "eligible": false,
-    "timestamp": "2026-12-02T23:52:35.503143+00:00",
+    "timestamp": "2026-12-03T10:07:20.815173+00:00",
     "details": {
       "measures": {
         "coverage": "78.7",
@@ -233,7 +292,7 @@
         "high": -1
       }
     },
-    "rank": 4
+    "rank": 5
   },
   {
     "team": "hardCoded",
@@ -247,7 +306,7 @@
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-02T23:52:38.420209+00:00",
+    "timestamp": "2026-12-03T10:07:31.523846+00:00",
     "details": {
       "measures": {
         "code_smells": "0",
@@ -291,6 +350,58 @@
         "high": -1
       }
     },
-    "rank": 5
+    "rank": 6
+  },
+  {
+    "team": "LUCIA CAMINOS",
+    "repo": "nuit-lucide/nuitlucide",
+    "score": -5.0,
+    "breakdown": {
+      "qualite": 0,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 0.0,
+      "bonus_malus": -5.0
+    },
+    "eligible": false,
+    "timestamp": "2026-12-03T10:07:34.535399+00:00",
+    "details": {
+      "measures": {},
+      "commits": 0,
+      "window_start": "2026-10-29T16:00:00+01:00",
+      "recoveries": 0,
+      "identity": {
+        "ok": true,
+        "expected_hash": "495f8a7daf7df8b104fc2ffc648d7af0f8a0aaf4e08b61a3ecedaa600c31fd8b",
+        "repo_id": 1481430020,
+        "created_at": "2026-12-02T23:48:57Z"
+      },
+      "tests": {
+        "status": "unavailable",
+        "detected": 0,
+        "failed": 0,
+        "failed_tests": 0,
+        "frameworks": ""
+      },
+      "quality_breakdown": {
+        "gate": 0,
+        "maintainability": 0,
+        "maintainability_rating": null,
+        "security": 0,
+        "security_rating": null,
+        "coverage": 0,
+        "coverage_percent": null,
+        "technical_debt_minutes": null,
+        "technical_debt_ratio_percent": null,
+        "code_smells": null,
+        "supply_chain": 0,
+        "total": 0
+      },
+      "supply_chain": {
+        "critical": -1,
+        "high": -1
+      }
+    },
+    "rank": 7
   }
 ]

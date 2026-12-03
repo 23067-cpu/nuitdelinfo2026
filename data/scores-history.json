@@ -259,6 +259,16 @@
       "resilience": 10,
       "heijunka": 9.0,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-03T10:07:20.815165+00:00",
+      "scoring_version": 2,
+      "total": 39.0,
+      "qualite": 35,
+      "pente": 0,
+      "resilience": 10,
+      "heijunka": 9.0,
+      "bonus_malus": -15.0
     }
   ],
   "Barba-bidule": [
@@ -284,6 +294,16 @@
     },
     {
       "ts": "2026-12-02T23:52:29.808513+00:00",
+      "scoring_version": 2,
+      "total": 60.49,
+      "qualite": 46.48,
+      "pente": 0.0,
+      "resilience": 5.0,
+      "heijunka": 9.01,
+      "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-03T10:07:11.887383+00:00",
       "scoring_version": 2,
       "total": 60.49,
       "qualite": 46.48,
@@ -323,6 +343,16 @@
       "resilience": 5.0,
       "heijunka": 9.01,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-03T10:07:41.175283+00:00",
+      "scoring_version": 2,
+      "total": 60.49,
+      "qualite": 46.48,
+      "pente": 0.0,
+      "resilience": 5.0,
+      "heijunka": 9.01,
+      "bonus_malus": 0.0
     }
   ],
   "X-Mind": [
@@ -338,6 +368,16 @@
     },
     {
       "ts": "2026-12-02T23:52:25.314664+00:00",
+      "scoring_version": 2,
+      "total": 72.04,
+      "qualite": 60,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.54,
+      "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-03T10:07:04.556504+00:00",
       "scoring_version": 2,
       "total": 72.04,
       "qualite": 60,
@@ -367,6 +407,40 @@
       "resilience": 0.0,
       "heijunka": 10.0,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-03T10:07:31.523817+00:00",
+      "scoring_version": 2,
+      "total": 18.0,
+      "qualite": 18,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 10.0,
+      "bonus_malus": -10.0
+    }
+  ],
+  "Amadeus": [
+    {
+      "ts": "2026-12-03T10:07:26.744992+00:00",
+      "scoring_version": 2,
+      "total": 65.04,
+      "qualite": 53,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.54,
+      "bonus_malus": 0.0
+    }
+  ],
+  "LUCIA CAMINOS": [
+    {
+      "ts": "2026-12-03T10:07:34.535392+00:00",
+      "scoring_version": 2,
+      "total": -5.0,
+      "qualite": 0,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 0.0,
+      "bonus_malus": -5.0
     }
   ]
 }
