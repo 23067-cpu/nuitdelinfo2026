@@ -49,6 +49,16 @@
       "resilience": 2.5,
       "heijunka": 9.85,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-03T19:41:08.358828+00:00",
+      "scoring_version": 2,
+      "total": 72.35,
+      "qualite": 60,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.85,
+      "bonus_malus": 0.0
     }
   ],
   "hardCoded": [
@@ -94,6 +104,16 @@
     },
     {
       "ts": "2026-12-03T19:34:19.506688+00:00",
+      "scoring_version": 2,
+      "total": 8.0,
+      "qualite": 18,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 0.0,
+      "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-03T19:41:48.740996+00:00",
       "scoring_version": 2,
       "total": 8.0,
       "qualite": 18,
@@ -153,6 +173,16 @@
       "resilience": 2.5,
       "heijunka": 10.0,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-03T19:41:42.392039+00:00",
+      "scoring_version": 2,
+      "total": 65.5,
+      "qualite": 53,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 10.0,
+      "bonus_malus": 0.0
     }
   ],
   "LUCIA CAMINOS": [
@@ -205,6 +235,16 @@
       "resilience": 0.0,
       "heijunka": 7.85,
       "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-03T19:42:24.461592+00:00",
+      "scoring_version": 2,
+      "total": 93.22,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 0.0,
+      "heijunka": 8.22,
+      "bonus_malus": 5.0
     }
   ],
   "1 of 1’s": [
@@ -220,6 +260,16 @@
     },
     {
       "ts": "2026-12-03T19:33:43.764790+00:00",
+      "scoring_version": 2,
+      "total": 26.07,
+      "qualite": 21.07,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 10.0,
+      "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-03T19:41:02.775081+00:00",
       "scoring_version": 2,
       "total": 26.07,
       "qualite": 21.07,
@@ -249,6 +299,16 @@
       "resilience": 0.0,
       "heijunka": 9.94,
       "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-03T19:41:13.838536+00:00",
+      "scoring_version": 2,
+      "total": 74.61,
+      "qualite": 60,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 9.61,
+      "bonus_malus": 5.0
     }
   ],
   "ANTRE": [
@@ -264,6 +324,16 @@
     },
     {
       "ts": "2026-12-03T19:33:54.623839+00:00",
+      "scoring_version": 2,
+      "total": 20.0,
+      "qualite": 15,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 10.0,
+      "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-03T19:41:16.505795+00:00",
       "scoring_version": 2,
       "total": 20.0,
       "qualite": 15,
@@ -293,6 +363,16 @@
       "resilience": 0.0,
       "heijunka": 9.71,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-03T19:41:22.113413+00:00",
+      "scoring_version": 2,
+      "total": 22.86,
+      "qualite": 23,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 9.86,
+      "bonus_malus": -10.0
     }
   ],
   "Ctrl + C": [
@@ -315,6 +395,16 @@
       "resilience": 0.0,
       "heijunka": 9.6,
       "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-03T19:41:27.709964+00:00",
+      "scoring_version": 2,
+      "total": 32.28,
+      "qualite": 32.4,
+      "pente": 0,
+      "resilience": 0.0,
+      "heijunka": 9.88,
+      "bonus_malus": -10.0
     }
   ],
   "Capybariste X Carre VIP": [
@@ -337,6 +427,16 @@
       "resilience": 0.0,
       "heijunka": 6.5,
       "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-03T19:41:37.769202+00:00",
+      "scoring_version": 2,
+      "total": 28.29,
+      "qualite": 33,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 5.29,
+      "bonus_malus": -10.0
     }
   ],
   "PROS": [
@@ -352,6 +452,16 @@
     },
     {
       "ts": "2026-12-03T19:34:23.982579+00:00",
+      "scoring_version": 2,
+      "total": 15.81,
+      "qualite": 18.0,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 7.81,
+      "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-03T19:41:53.612323+00:00",
       "scoring_version": 2,
       "total": 15.81,
       "qualite": 18.0,
@@ -381,6 +491,16 @@
       "resilience": 2.5,
       "heijunka": 9.14,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-03T19:41:58.055531+00:00",
+      "scoring_version": 2,
+      "total": 24.64,
+      "qualite": 23.0,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.14,
+      "bonus_malus": -10.0
     }
   ],
   "Le plus beau maçon de France... et les autres": [
@@ -396,6 +516,16 @@
     },
     {
       "ts": "2026-12-03T19:34:32.616776+00:00",
+      "scoring_version": 2,
+      "total": 24.64,
+      "qualite": 23.0,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.14,
+      "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-03T19:42:02.476500+00:00",
       "scoring_version": 2,
       "total": 24.64,
       "qualite": 23.0,
@@ -425,6 +555,16 @@
       "resilience": 0.0,
       "heijunka": 10.0,
       "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-03T19:42:07.632389+00:00",
+      "scoring_version": 2,
+      "total": 26.07,
+      "qualite": 21.07,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 10.0,
+      "bonus_malus": -5.0
     }
   ],
   "Claude خليها على": [
@@ -440,6 +580,16 @@
     },
     {
       "ts": "2026-12-03T19:34:41.781155+00:00",
+      "scoring_version": 2,
+      "total": 16.68,
+      "qualite": 15.0,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.18,
+      "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-03T19:42:12.509033+00:00",
       "scoring_version": 2,
       "total": 16.68,
       "qualite": 15.0,
@@ -469,6 +619,16 @@
       "resilience": 0.0,
       "heijunka": 10.0,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-03T19:42:28.202673+00:00",
+      "scoring_version": 2,
+      "total": 0.0,
+      "qualite": 0,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 10.0,
+      "bonus_malus": -10.0
     }
   ],
   "kurkkumopo": [
@@ -491,6 +651,28 @@
       "resilience": 0.0,
       "heijunka": -0.0,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-03T19:42:32.260585+00:00",
+      "scoring_version": 2,
+      "total": 55.0,
+      "qualite": 55,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": -0.0,
+      "bonus_malus": 0.0
+    }
+  ],
+  "MM Restaurant": [
+    {
+      "ts": "2026-12-03T19:41:44.941120+00:00",
+      "scoring_version": 2,
+      "total": 13.0,
+      "qualite": 18,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": -0.0,
+      "bonus_malus": -5.0
     }
   ]
 }
