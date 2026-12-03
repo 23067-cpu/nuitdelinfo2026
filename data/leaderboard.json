@@ -2,16 +2,16 @@
   {
     "team": "X-Mind",
     "repo": "ghassenellili/ndi-2026-toyota-tps",
-    "score": 72.04,
+    "score": 62.5,
     "breakdown": {
       "qualite": 60,
       "pente": 0.0,
       "resilience": 2.5,
-      "heijunka": 9.54,
+      "heijunka": 0.0,
       "bonus_malus": 0.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T10:07:04.556512+00:00",
+    "timestamp": "2026-12-03T13:49:09.572121+00:00",
     "details": {
       "measures": {
         "coverage": "100.0",
@@ -21,8 +21,8 @@
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 8,
-      "window_start": "2026-10-29T16:00:00+01:00",
+      "commits": 0,
+      "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 1,
       "identity": {
         "ok": true,
@@ -61,16 +61,16 @@
   {
     "team": "Amadeus",
     "repo": "amadeus-squad/defi-principal",
-    "score": 65.04,
+    "score": 55.5,
     "breakdown": {
       "qualite": 53,
       "pente": 0.0,
       "resilience": 2.5,
-      "heijunka": 9.54,
+      "heijunka": 0.0,
       "bonus_malus": 0.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T10:07:26.745001+00:00",
+    "timestamp": "2026-12-03T13:49:15.562170+00:00",
     "details": {
       "measures": {
         "coverage": "100.0",
@@ -80,8 +80,8 @@
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 8,
-      "window_start": "2026-10-29T16:00:00+01:00",
+      "commits": 0,
+      "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 1,
       "identity": {
         "ok": true,
@@ -120,16 +120,16 @@
   {
     "team": "hardCoded",
     "repo": "hamdi-glissa/TOYOTA-project",
-    "score": 18.0,
+    "score": 8.0,
     "breakdown": {
       "qualite": 18,
       "pente": 0.0,
       "resilience": 0.0,
-      "heijunka": 10.0,
+      "heijunka": 0.0,
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T10:07:31.523846+00:00",
+    "timestamp": "2026-12-03T13:49:19.777402+00:00",
     "details": {
       "measures": {
         "code_smells": "0",
@@ -138,8 +138,8 @@
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 2,
-      "window_start": "2026-10-29T16:00:00+01:00",
+      "commits": 0,
+      "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
         "ok": true,
@@ -173,7 +173,7 @@
         "high": -1
       }
     },
-    "rank": 6
+    "rank": 3
   },
   {
     "team": "LUCIA CAMINOS",
@@ -187,11 +187,11 @@
       "bonus_malus": -5.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T10:07:34.535399+00:00",
+    "timestamp": "2026-12-03T13:49:22.255769+00:00",
     "details": {
       "measures": {},
       "commits": 0,
-      "window_start": "2026-10-29T16:00:00+01:00",
+      "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
         "ok": true,
@@ -225,6 +225,6 @@
         "high": -1
       }
     },
-    "rank": 7
+    "rank": 4
   }
 ]
