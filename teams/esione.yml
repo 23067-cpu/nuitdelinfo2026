@@ -1,0 +1,26 @@
+# Équipe : esione
+# Repo   : Haingue/nuitdelinfo2026
+team-name: "esione"
+repo: "Haingue/nuitdelinfo2026"
+identity-hash: "52cd8e6a0a86f71f8f728d3f18ded8b177fa7963495397152b917234395c798e"
+sonar-org: "estcool9"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "esione"
+      identity-hash: "52cd8e6a0a86f71f8f728d3f18ded8b177fa7963495397152b917234395c798e"
+      sonar-org: "estcool9"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
