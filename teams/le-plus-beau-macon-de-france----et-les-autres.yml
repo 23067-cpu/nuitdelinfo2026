@@ -1,0 +1,26 @@
+# Équipe : Le plus beau macon de France... et les autres
+# Repo   : inspflof/nuit-de-l-info-2026
+team-name: "Le plus beau macon de France... et les autres"
+repo: "inspflof/nuit-de-l-info-2026"
+identity-hash: "754035a9184927e0a23a21b92855a04152ae989e977b5760b80439252dd56ad2"
+sonar-org: "inspflof"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "Le plus beau macon de France... et les autres"
+      identity-hash: "754035a9184927e0a23a21b92855a04152ae989e977b5760b80439252dd56ad2"
+      sonar-org: "inspflof"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
