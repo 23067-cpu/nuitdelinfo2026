@@ -405,6 +405,16 @@
       "resilience": 2.5,
       "heijunka": 0.0,
       "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-03T19:23:51.902294+00:00",
+      "scoring_version": 2,
+      "total": 67.35,
+      "qualite": 60,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.85,
+      "bonus_malus": -5.0
     }
   ],
   "hardCoded": [
@@ -457,6 +467,16 @@
       "resilience": 0.0,
       "heijunka": 0.0,
       "bonus_malus": -15.0
+    },
+    {
+      "ts": "2026-12-03T19:24:24.180419+00:00",
+      "scoring_version": 2,
+      "total": 3.0,
+      "qualite": 18,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 0.0,
+      "bonus_malus": -15.0
     }
   ],
   "Amadeus": [
@@ -488,6 +508,16 @@
       "pente": 0.0,
       "resilience": 2.5,
       "heijunka": 0.0,
+      "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-03T19:24:20.648947+00:00",
+      "scoring_version": 2,
+      "total": 60.5,
+      "qualite": 53,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 10.0,
       "bonus_malus": -5.0
     }
   ],
@@ -521,6 +551,172 @@
       "resilience": 0.0,
       "heijunka": 0.0,
       "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-03T19:24:56.426473+00:00",
+      "scoring_version": 2,
+      "total": 92.54,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 0.0,
+      "heijunka": 7.54,
+      "bonus_malus": 5.0
+    }
+  ],
+  "1 of 1’s": [
+    {
+      "ts": "2026-12-03T19:23:46.876242+00:00",
+      "scoring_version": 2,
+      "total": 26.07,
+      "qualite": 21.07,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 10.0,
+      "bonus_malus": -5.0
+    }
+  ],
+  "NightShift": [
+    {
+      "ts": "2026-12-03T19:23:56.134270+00:00",
+      "scoring_version": 2,
+      "total": 74.54,
+      "qualite": 60,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 9.54,
+      "bonus_malus": 5.0
+    }
+  ],
+  "ANTRE": [
+    {
+      "ts": "2026-12-03T19:23:59.072886+00:00",
+      "scoring_version": 2,
+      "total": 20.0,
+      "qualite": 15,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 10.0,
+      "bonus_malus": -5.0
+    }
+  ],
+  "VNStack": [
+    {
+      "ts": "2026-12-03T19:24:03.963254+00:00",
+      "scoring_version": 2,
+      "total": 22.71,
+      "qualite": 23,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 9.71,
+      "bonus_malus": -10.0
+    }
+  ],
+  "Ctrl + C": [
+    {
+      "ts": "2026-12-03T19:24:08.672507+00:00",
+      "scoring_version": 2,
+      "total": 38.0,
+      "qualite": 33,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 10.0,
+      "bonus_malus": -5.0
+    }
+  ],
+  "Capybariste X Carre VIP": [
+    {
+      "ts": "2026-12-03T19:24:15.895342+00:00",
+      "scoring_version": 2,
+      "total": 37.94,
+      "qualite": 33,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 9.94,
+      "bonus_malus": -5.0
+    }
+  ],
+  "PROS": [
+    {
+      "ts": "2026-12-03T19:24:28.180459+00:00",
+      "scoring_version": 2,
+      "total": 14.78,
+      "qualite": 18,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 6.78,
+      "bonus_malus": -10.0
+    }
+  ],
+  "Le plus beau macon de France... et les autres": [
+    {
+      "ts": "2026-12-03T19:24:32.455049+00:00",
+      "scoring_version": 2,
+      "total": 24.64,
+      "qualite": 23.0,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.14,
+      "bonus_malus": -10.0
+    }
+  ],
+  "Le plus beau maçon de France... et les autres": [
+    {
+      "ts": "2026-12-03T19:24:36.785147+00:00",
+      "scoring_version": 2,
+      "total": 24.64,
+      "qualite": 23.0,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.14,
+      "bonus_malus": -10.0
+    }
+  ],
+  "1 of 1's": [
+    {
+      "ts": "2026-12-03T19:24:41.716257+00:00",
+      "scoring_version": 2,
+      "total": 26.07,
+      "qualite": 21.07,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 10.0,
+      "bonus_malus": -5.0
+    }
+  ],
+  "Claude خليها على": [
+    {
+      "ts": "2026-12-03T19:24:46.026559+00:00",
+      "scoring_version": 2,
+      "total": 15.0,
+      "qualite": 15,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 10.0,
+      "bonus_malus": -10.0
+    }
+  ],
+  "Et puis thonpy": [
+    {
+      "ts": "2026-12-03T19:24:59.648341+00:00",
+      "scoring_version": 2,
+      "total": 0.0,
+      "qualite": 0,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 10.0,
+      "bonus_malus": -10.0
+    }
+  ],
+  "kurkkumopo": [
+    {
+      "ts": "2026-12-03T19:25:03.423388+00:00",
+      "scoring_version": 2,
+      "total": 55.0,
+      "qualite": 55,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": -0.0,
+      "bonus_malus": 0.0
     }
   ]
 }
