@@ -57,12 +57,16 @@ export default function TeamDetail({ team, history, onClose }) {
       >
         <MascotCrossing />
         <div className="flex items-start justify-between">
-          <h2 className="text-2xl font-black text-[var(--color-foreground-primary)]">{team.team}</h2>
+          <h2 className="text-2xl font-black text-[var(--color-foreground-primary)]">
+            {team.team}
+          </h2>
           <div className="text-right">
             <div className="font-mono text-3xl font-semibold text-[var(--color-foreground-primary-on-neutral-default)]">
               {(team.score ?? 0).toFixed(1)}
             </div>
-            <div className="text-xs text-[var(--color-foreground-secondary)]">points · #{team.rank}</div>
+            <div className="text-xs text-[var(--color-foreground-secondary)]">
+              points · #{team.rank}
+            </div>
           </div>
         </div>
 
@@ -89,7 +93,9 @@ export default function TeamDetail({ team, history, onClose }) {
                     key={label}
                     className="flex items-center justify-between gap-4"
                   >
-                    <dt className="text-[var(--color-foreground-secondary)]">{label}</dt>
+                    <dt className="text-[var(--color-foreground-secondary)]">
+                      {label}
+                    </dt>
                     <dd className="text-right tabular-nums text-[var(--color-foreground-primary)]">
                       {points}/{max}
                     </dd>

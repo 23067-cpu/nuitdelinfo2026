@@ -1,8 +1,28 @@
 const SEGMENTS = [
-  { key: 'qualite', label: 'Qualité', max: 60, color: 'bg-[var(--color-fill-success-default)]' },
-  { key: 'pente', label: 'Kaizen', max: 20, color: 'bg-[var(--color-fill-info-subtle)]' },
-  { key: 'resilience', label: 'Résilience', max: 10, color: 'bg-[var(--color-fill-warning-default)]' },
-  { key: 'heijunka', label: 'Heijunka', max: 10, color: 'bg-[var(--color-core-indigo-400)]' },
+  {
+    key: 'qualite',
+    label: 'Qualité',
+    max: 60,
+    color: 'bg-[var(--color-fill-success-default)]',
+  },
+  {
+    key: 'pente',
+    label: 'Kaizen',
+    max: 20,
+    color: 'bg-[var(--color-fill-info-subtle)]',
+  },
+  {
+    key: 'resilience',
+    label: 'Résilience',
+    max: 10,
+    color: 'bg-[var(--color-fill-warning-default)]',
+  },
+  {
+    key: 'heijunka',
+    label: 'Heijunka',
+    max: 10,
+    color: 'bg-[var(--color-core-indigo-400)]',
+  },
 ]
 
 const SCALE = 108 // total max affichable (100 + bonus)
@@ -25,10 +45,10 @@ export default function BreakdownChart({ breakdown }) {
             />
           )
         })}
-        {bonus < 0 && (
+        {bonus > 0 && (
           <div
             title={`Malus : ${bonus} pts`}
-            className="bg-[var(--color-fill-error-default)] transition-all duration-700"
+            className="bg-[var(--color-foreground-success-default)] transition-all duration-700"
             style={{ width: `${(Math.abs(bonus) / SCALE) * 100}%` }}
           />
         )}
@@ -38,7 +58,9 @@ export default function BreakdownChart({ breakdown }) {
           <span key={s.key} className="flex items-center gap-1">
             <span className={`inline-block h-2 w-2 rounded-full ${s.color}`} />
             {s.label}{' '}
-            <span className="text-[var(--color-foreground-primary)]">{breakdown[s.key] ?? 0}</span>
+            <span className="text-[var(--color-foreground-primary)]">
+              {breakdown[s.key] ?? 0}
+            </span>
           </span>
         ))}
         {bonus !== 0 && (

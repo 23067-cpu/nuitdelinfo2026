@@ -32,7 +32,7 @@
       "pente": 5,
       "resilience": 7.5,
       "heijunka": 8,
-      "bonus_malus": 0
+      "bonus_malus": 10
     }
   },
   {
@@ -68,7 +68,7 @@
       "pente": 5,
       "resilience": 7.5,
       "heijunka": 7.5,
-      "bonus_malus": 0
+      "bonus_malus": -10
     }
   },
   {
