@@ -1,0 +1,26 @@
+# Équipe : 1 of 1’s
+# Repo   : amazing-source/nuit-de-l-info
+team-name: "1 of 1’s"
+repo: "amazing-source/nuit-de-l-info"
+identity-hash: "97e45073004f076546e6e72c8e016a859c34957d1ecb7d70e48fe90a8a7c12aa"
+sonar-org: "amazing-source"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "1 of 1’s"
+      identity-hash: "97e45073004f076546e6e72c8e016a859c34957d1ecb7d70e48fe90a8a7c12aa"
+      sonar-org: "amazing-source"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
