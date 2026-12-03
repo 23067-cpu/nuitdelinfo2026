@@ -1,0 +1,26 @@
+# Équipe : Chuck Norris forever
+# Repo   : hugorouff/nuit-info-2026
+team-name: "Chuck Norris forever"
+repo: "hugorouff/nuit-info-2026"
+identity-hash: "9520cd2ab85d6a4f48b7a8e032d55e298fa05b7d2477b4f2d123470a7fb23cda"
+sonar-org: "hugorouff"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "Chuck Norris forever"
+      identity-hash: "9520cd2ab85d6a4f48b7a8e032d55e298fa05b7d2477b4f2d123470a7fb23cda"
+      sonar-org: "hugorouff"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
