@@ -1,0 +1,26 @@
+# Équipe : 4bits-castres
+# Repo   : 4bits-castres/nuit-de-info-2026
+team-name: "4bits-castres"
+repo: "4bits-castres/nuit-de-info-2026"
+identity-hash: "d7c6f96ef1c426e59c57f41ccaa70f8af031c5a7f66211b8f67ec71fc2131d06"
+sonar-org: "4bits-castres"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "4bits-castres"
+      identity-hash: "d7c6f96ef1c426e59c57f41ccaa70f8af031c5a7f66211b8f67ec71fc2131d06"
+      sonar-org: "4bits-castres"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
