@@ -1,0 +1,26 @@
+# Équipe : La nuit du VibeCode
+# Repo   : theoblaise1/NDI-2026-toyota
+team-name: "La nuit du VibeCode"
+repo: "theoblaise1/NDI-2026-toyota"
+identity-hash: "02382c15e8e52e86f8f9978863e92f9ef0691bb74a9702bb94babbbfff11d050"
+sonar-org: "theoblaise1"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "La nuit du VibeCode"
+      identity-hash: "02382c15e8e52e86f8f9978863e92f9ef0691bb74a9702bb94babbbfff11d050"
+      sonar-org: "theoblaise1"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
