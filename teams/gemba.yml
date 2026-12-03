@@ -1,0 +1,26 @@
+# Équipe : Gemba
+# Repo   : 25038-ux/memoria-2046
+team-name: "Gemba"
+repo: "25038-ux/memoria-2046"
+identity-hash: "78e665164472ab8fe64230cd6449774947ae5fc63bb55ca4a208cbffccb7c229"
+sonar-org: "25038-ux"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "Gemba"
+      identity-hash: "78e665164472ab8fe64230cd6449774947ae5fc63bb55ca4a208cbffccb7c229"
+      sonar-org: "25038-ux"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
