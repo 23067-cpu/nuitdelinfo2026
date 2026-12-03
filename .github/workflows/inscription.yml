@@ -2,23 +2,37 @@ name: TPS Challenge — Bot d'inscription
 
 on:
   issues:
-    types: [opened]
+    types: [opened, reopened]
+  issue_comment:
+    types: [created]
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: "Numéro de l'issue à (ré)inscrire"
+        required: true
+        type: string
 
 permissions:
   contents: write # commit de teams/<team>.yml
   issues: write # labels + commentaires
 
 concurrency:
-  group: inscription-${{ github.event.issue.number }}
+  group: inscription-${{ github.event.issue.number || github.event.inputs.issue_number }}
   cancel-in-progress: false
 
 env:
   QUALITY_WORKFLOW_REF: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+  ISSUE_NUMBER: ${{ github.event.issue.number || github.event.inputs.issue_number }}
 
 jobs:
   inscrire:
     name: "Validation & génération du fichier d'équipe"
-    if: contains(github.event.issue.labels.*.name, 'inscription')
+    if: >
+      (github.event_name == 'issues' && contains(github.event.issue.labels.*.name, 'inscription'))
+      || (github.event_name == 'issue_comment'
+          && contains(github.event.comment.body, '/relancer')
+          && contains(github.event.issue.labels.*.name, 'inscription'))
+      || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -31,7 +45,13 @@ jobs:
         id: form
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
+          GH_TOKEN: ${{ github.token }}
         run: |
+          # En workflow_dispatch, github.event.issue.body est vide :
+          # on récupère le body via l'API.
+          if [ -z "$ISSUE_BODY" ]; then
+            ISSUE_BODY=$(gh issue view "$ISSUE_NUMBER" --json body --jq .body)
+          fi
           TEAM_NAME=$(printf '%s' "$ISSUE_BODY" | awk '/^### Nom de votre équipe$/{getline; getline; print; exit}')
           REPO_URL=$(printf '%s' "$ISSUE_BODY" | awk '/^### URL de votre repository GitHub public$/{getline; getline; print; exit}')
           REPO_FULL=$(printf '%s' "$REPO_URL" | sed 's|https://github.com/||; s|/$||')
@@ -63,9 +83,9 @@ jobs:
             FAIL=1
           fi
           if [ "$FAIL" = "1" ]; then
-            gh issue comment ${{ github.event.issue.number }} --body \
+            gh issue comment "$ISSUE_NUMBER" --body \
               "⛔ Inscription refusée : nom d'équipe ou repository déjà utilisé. Contactez les organisateurs."
-            gh issue close ${{ github.event.issue.number }}
+            gh issue close "$ISSUE_NUMBER"
             exit 1
           fi
 
@@ -78,17 +98,17 @@ jobs:
           REPO: ${{ steps.form.outputs.repo-full }}
         run: |
           INFO=$(gh api "repos/${REPO}" 2>/dev/null) || {
-            gh issue comment ${{ github.event.issue.number }} --body \
+            gh issue comment "$ISSUE_NUMBER" --body \
               "⛔ Repository \`${REPO}\` introuvable ou privé. Corrigez l'URL puis rouvrez une issue d'inscription."
-            gh issue close ${{ github.event.issue.number }}
+            gh issue close "$ISSUE_NUMBER"
             exit 1
           }
           REPO_ID=$(echo "$INFO" | jq .id)
           VISIBILITY=$(echo "$INFO" | jq -r .visibility)
           if [ "$VISIBILITY" != "public" ]; then
-            gh issue comment ${{ github.event.issue.number }} --body \
+            gh issue comment "$ISSUE_NUMBER" --body \
               "⛔ Le repository doit être **public** (requis pour SonarCloud et l'évaluation)."
-            gh issue close ${{ github.event.issue.number }}
+            gh issue close "$ISSUE_NUMBER"
             exit 1
           fi
           echo "REPO_ID=$REPO_ID" >> "$GITHUB_ENV"
@@ -150,6 +170,7 @@ jobs:
         run: |
           git config user.name "tpsc-bot"
           git config user.email "bot@users.noreply.github.com"
+          git pull --rebase
           git add "teams/${{ steps.form.outputs.slug }}.yml"
           git commit -m "inscription: ${{ steps.form.outputs.team-name }} [skip ci]"
           git push
@@ -179,6 +200,6 @@ jobs:
             echo ""
             echo '⚠️ **Ne modifiez jamais ce fichier** : son intégrité est vérifiée par hash à chaque exécution.'
           } > /tmp/comment.md
-          gh issue comment ${{ github.event.issue.number }} --body-file /tmp/comment.md
-          gh issue edit ${{ github.event.issue.number }} --remove-label "inscription"
-          gh issue edit ${{ github.event.issue.number }} --add-label "inscrit ✅"
+          gh issue comment "$ISSUE_NUMBER" --body-file /tmp/comment.md
+          gh issue edit "$ISSUE_NUMBER" --remove-label "inscription"
+          gh issue edit "$ISSUE_NUMBER" --add-label "inscrit ✅"
