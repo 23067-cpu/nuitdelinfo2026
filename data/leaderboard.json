@@ -2,16 +2,16 @@
   {
     "team": "LUCIA CAMINOS",
     "repo": "nuit-lucide/nuitlucide",
-    "score": 92.54,
+    "score": 92.85,
     "breakdown": {
       "qualite": 60,
       "pente": 20,
       "resilience": 0.0,
-      "heijunka": 7.54,
+      "heijunka": 7.85,
       "bonus_malus": 5.0
     },
     "eligible": true,
-    "timestamp": "2026-12-03T19:24:56.426484+00:00",
+    "timestamp": "2026-12-03T19:34:51.834360+00:00",
     "details": {
       "measures": {
         "coverage": "97.4",
@@ -21,7 +21,7 @@
         "sqale_index": "199",
         "sqale_rating": "1.0"
       },
-      "commits": 187,
+      "commits": 195,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -61,26 +61,26 @@
   {
     "team": "NightShift",
     "repo": "23043-web/toyota",
-    "score": 74.54,
+    "score": 74.94,
     "breakdown": {
       "qualite": 60,
       "pente": 0.0,
       "resilience": 0.0,
-      "heijunka": 9.54,
+      "heijunka": 9.94,
       "bonus_malus": 5.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T19:23:56.134276+00:00",
+    "timestamp": "2026-12-03T19:33:52.372043+00:00",
     "details": {
       "measures": {
-        "coverage": "85.4",
+        "coverage": "93.7",
         "code_smells": "0",
         "security_rating": "1.0",
         "sqale_debt_ratio": "0.0",
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 8,
+      "commits": 11,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -103,7 +103,7 @@
         "security": 10,
         "security_rating": "A",
         "coverage": 10,
-        "coverage_percent": 85.4,
+        "coverage_percent": 93.7,
         "technical_debt_minutes": 0.0,
         "technical_debt_ratio_percent": 0.0,
         "code_smells": 0.0,
@@ -120,16 +120,16 @@
   {
     "team": "X-Mind",
     "repo": "ghassenellili/ndi-2026-toyota-tps",
-    "score": 67.35,
+    "score": 72.35,
     "breakdown": {
       "qualite": 60,
       "pente": 0.0,
       "resilience": 2.5,
       "heijunka": 9.85,
-      "bonus_malus": -5.0
+      "bonus_malus": 0.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T19:23:51.902305+00:00",
+    "timestamp": "2026-12-03T19:33:48.376420+00:00",
     "details": {
       "measures": {
         "coverage": "100.0",
@@ -179,16 +179,16 @@
   {
     "team": "Amadeus",
     "repo": "amadeus-squad/defi-principal",
-    "score": 60.5,
+    "score": 65.5,
     "breakdown": {
       "qualite": 53,
       "pente": 0.0,
       "resilience": 2.5,
       "heijunka": 10.0,
-      "bonus_malus": -5.0
+      "bonus_malus": 0.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T19:24:20.648954+00:00",
+    "timestamp": "2026-12-03T19:34:16.046204+00:00",
     "details": {
       "measures": {
         "coverage": "100.0",
@@ -247,7 +247,7 @@
       "bonus_malus": 0.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T19:25:03.423396+00:00",
+    "timestamp": "2026-12-03T19:34:59.383231+00:00",
     "details": {
       "measures": {
         "coverage": "100.0",
@@ -297,16 +297,16 @@
   {
     "team": "Ctrl + C",
     "repo": "JUC0AG0G0/CTRL-C-nuit-de-linfo-2026",
-    "score": 38.0,
+    "score": 37.6,
     "breakdown": {
       "qualite": 33,
       "pente": 0.0,
       "resilience": 0.0,
-      "heijunka": 10.0,
+      "heijunka": 9.6,
       "bonus_malus": -5.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T19:24:08.672522+00:00",
+    "timestamp": "2026-12-03T19:34:03.684429+00:00",
     "details": {
       "measures": {
         "coverage": "97.4",
@@ -316,7 +316,7 @@
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 8,
+      "commits": 10,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -356,26 +356,26 @@
   {
     "team": "Capybariste X Carre VIP",
     "repo": "CapyNDI2025/NDI2026",
-    "score": 37.94,
+    "score": 34.5,
     "breakdown": {
       "qualite": 33,
       "pente": 0.0,
       "resilience": 0.0,
-      "heijunka": 9.94,
+      "heijunka": 6.5,
       "bonus_malus": -5.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T19:24:15.895352+00:00",
+    "timestamp": "2026-12-03T19:34:11.768729+00:00",
     "details": {
       "measures": {
-        "coverage": "100.0",
+        "coverage": "99.6",
         "code_smells": "10",
         "security_rating": "3.0",
-        "sqale_debt_ratio": "0.1",
+        "sqale_debt_ratio": "0.0",
         "sqale_index": "20",
         "sqale_rating": "1.0"
       },
-      "commits": 11,
+      "commits": 36,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -398,9 +398,9 @@
         "security": 3,
         "security_rating": "C",
         "coverage": 10,
-        "coverage_percent": 100.0,
+        "coverage_percent": 99.6,
         "technical_debt_minutes": 20.0,
-        "technical_debt_ratio_percent": 0.1,
+        "technical_debt_ratio_percent": 0.0,
         "code_smells": 10.0,
         "supply_chain": 5,
         "total": 33
@@ -424,7 +424,7 @@
       "bonus_malus": -5.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T19:23:46.876252+00:00",
+    "timestamp": "2026-12-03T19:33:43.764801+00:00",
     "details": {
       "measures": {
         "coverage": "18.4",
@@ -483,7 +483,7 @@
       "bonus_malus": -5.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T19:24:41.716264+00:00",
+    "timestamp": "2026-12-03T19:34:37.373668+00:00",
     "details": {
       "measures": {
         "coverage": "18.4",
@@ -542,7 +542,7 @@
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T19:24:32.455058+00:00",
+    "timestamp": "2026-12-03T19:34:28.575603+00:00",
     "details": {
       "measures": {
         "coverage": "0.0",
@@ -601,7 +601,7 @@
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T19:24:36.785154+00:00",
+    "timestamp": "2026-12-03T19:34:32.616785+00:00",
     "details": {
       "measures": {
         "coverage": "0.0",
@@ -660,7 +660,7 @@
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T19:24:03.963261+00:00",
+    "timestamp": "2026-12-03T19:33:59.151873+00:00",
     "details": {
       "measures": {
         "code_smells": "5",
@@ -681,8 +681,8 @@
       "tests": {
         "status": "failed",
         "detected": 2,
-        "failed": 2,
-        "failed_tests": 1,
+        "failed": 1,
+        "failed_tests": 0,
         "frameworks": "Python (pytest /__w/vnstack-n2i/vnstack-n2i/backend), Node (/__w/vnstack-n2i/vnstack-n2i/frontend)"
       },
       "quality_breakdown": {
@@ -718,7 +718,7 @@
       "bonus_malus": -5.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T19:23:59.072893+00:00",
+    "timestamp": "2026-12-03T19:33:54.623846+00:00",
     "details": {
       "measures": {
         "code_smells": "0",
@@ -767,27 +767,28 @@
   {
     "team": "Claude خليها على",
     "repo": "ndi-2026-khaliha-ala-claude/ndi-2026",
-    "score": 15.0,
+    "score": 16.68,
     "breakdown": {
-      "qualite": 15,
+      "qualite": 15.0,
       "pente": 0.0,
-      "resilience": 0.0,
-      "heijunka": 10.0,
+      "resilience": 2.5,
+      "heijunka": 9.18,
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T19:24:46.026564+00:00",
+    "timestamp": "2026-12-03T19:34:41.781163+00:00",
     "details": {
       "measures": {
+        "coverage": "0.0",
         "code_smells": "0",
         "security_rating": "5.0",
         "sqale_debt_ratio": "0.0",
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 2,
+      "commits": 3,
       "window_start": "2026-12-03T12:00:00+01:00",
-      "recoveries": 0,
+      "recoveries": 1,
       "identity": {
         "ok": true,
         "expected_hash": "f25312bbfa4601534b912c1501b6b1f5c37b046fae63162d649767d882f77e4b",
@@ -807,13 +808,13 @@
         "maintainability_rating": "A",
         "security": 0,
         "security_rating": "E",
-        "coverage": 0,
-        "coverage_percent": null,
+        "coverage": 0.0,
+        "coverage_percent": 0.0,
         "technical_debt_minutes": 0.0,
         "technical_debt_ratio_percent": 0.0,
         "code_smells": 0.0,
         "supply_chain": 0,
-        "total": 15
+        "total": 15.0
       },
       "supply_chain": {
         "critical": -1,
@@ -825,25 +826,26 @@
   {
     "team": "PROS",
     "repo": "Ccestmoi/NuitInfo2026",
-    "score": 14.78,
+    "score": 15.81,
     "breakdown": {
-      "qualite": 18,
+      "qualite": 18.0,
       "pente": 0.0,
       "resilience": 0.0,
-      "heijunka": 6.78,
+      "heijunka": 7.81,
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T19:24:28.180464+00:00",
+    "timestamp": "2026-12-03T19:34:23.982590+00:00",
     "details": {
       "measures": {
+        "coverage": "0.0",
         "code_smells": "0",
         "security_rating": "3.0",
         "sqale_debt_ratio": "0.0",
         "sqale_index": "0",
         "sqale_rating": "1.0"
       },
-      "commits": 10,
+      "commits": 15,
       "window_start": "2026-12-03T12:00:00+01:00",
       "recoveries": 0,
       "identity": {
@@ -865,13 +867,13 @@
         "maintainability_rating": "A",
         "security": 3,
         "security_rating": "C",
-        "coverage": 0,
-        "coverage_percent": null,
+        "coverage": 0.0,
+        "coverage_percent": 0.0,
         "technical_debt_minutes": 0.0,
         "technical_debt_ratio_percent": 0.0,
         "code_smells": 0.0,
         "supply_chain": 0,
-        "total": 18
+        "total": 18.0
       },
       "supply_chain": {
         "critical": -1,
@@ -883,16 +885,16 @@
   {
     "team": "hardCoded",
     "repo": "hamdi-glissa/TOYOTA-project",
-    "score": 3.0,
+    "score": 8.0,
     "breakdown": {
       "qualite": 18,
       "pente": 0.0,
       "resilience": 0.0,
       "heijunka": 0.0,
-      "bonus_malus": -15.0
+      "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T19:24:24.180425+00:00",
+    "timestamp": "2026-12-03T19:34:19.506697+00:00",
     "details": {
       "measures": {
         "code_smells": "0",
@@ -950,7 +952,7 @@
       "bonus_malus": -10.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T19:24:59.648347+00:00",
+    "timestamp": "2026-12-03T19:34:55.599464+00:00",
     "details": {
       "measures": {},
       "commits": 2,

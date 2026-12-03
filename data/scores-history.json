@@ -415,6 +415,16 @@
       "resilience": 2.5,
       "heijunka": 9.85,
       "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-03T19:33:48.376408+00:00",
+      "scoring_version": 2,
+      "total": 72.35,
+      "qualite": 60,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.85,
+      "bonus_malus": 0.0
     }
   ],
   "hardCoded": [
@@ -477,6 +487,16 @@
       "resilience": 0.0,
       "heijunka": 0.0,
       "bonus_malus": -15.0
+    },
+    {
+      "ts": "2026-12-03T19:34:19.506688+00:00",
+      "scoring_version": 2,
+      "total": 8.0,
+      "qualite": 18,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 0.0,
+      "bonus_malus": -10.0
     }
   ],
   "Amadeus": [
@@ -519,6 +539,16 @@
       "resilience": 2.5,
       "heijunka": 10.0,
       "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-03T19:34:16.046195+00:00",
+      "scoring_version": 2,
+      "total": 65.5,
+      "qualite": 53,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 10.0,
+      "bonus_malus": 0.0
     }
   ],
   "LUCIA CAMINOS": [
@@ -561,11 +591,31 @@
       "resilience": 0.0,
       "heijunka": 7.54,
       "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-03T19:34:51.834351+00:00",
+      "scoring_version": 2,
+      "total": 92.85,
+      "qualite": 60,
+      "pente": 20,
+      "resilience": 0.0,
+      "heijunka": 7.85,
+      "bonus_malus": 5.0
     }
   ],
   "1 of 1’s": [
     {
       "ts": "2026-12-03T19:23:46.876242+00:00",
+      "scoring_version": 2,
+      "total": 26.07,
+      "qualite": 21.07,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 10.0,
+      "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-03T19:33:43.764790+00:00",
       "scoring_version": 2,
       "total": 26.07,
       "qualite": 21.07,
@@ -585,11 +635,31 @@
       "resilience": 0.0,
       "heijunka": 9.54,
       "bonus_malus": 5.0
+    },
+    {
+      "ts": "2026-12-03T19:33:52.372035+00:00",
+      "scoring_version": 2,
+      "total": 74.94,
+      "qualite": 60,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 9.94,
+      "bonus_malus": 5.0
     }
   ],
   "ANTRE": [
     {
       "ts": "2026-12-03T19:23:59.072886+00:00",
+      "scoring_version": 2,
+      "total": 20.0,
+      "qualite": 15,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 10.0,
+      "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-03T19:33:54.623839+00:00",
       "scoring_version": 2,
       "total": 20.0,
       "qualite": 15,
@@ -609,6 +679,16 @@
       "resilience": 0.0,
       "heijunka": 9.71,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-03T19:33:59.151863+00:00",
+      "scoring_version": 2,
+      "total": 22.71,
+      "qualite": 23,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 9.71,
+      "bonus_malus": -10.0
     }
   ],
   "Ctrl + C": [
@@ -620,6 +700,16 @@
       "pente": 0.0,
       "resilience": 0.0,
       "heijunka": 10.0,
+      "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-03T19:34:03.684422+00:00",
+      "scoring_version": 2,
+      "total": 37.6,
+      "qualite": 33,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 9.6,
       "bonus_malus": -5.0
     }
   ],
@@ -633,6 +723,16 @@
       "resilience": 0.0,
       "heijunka": 9.94,
       "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-03T19:34:11.768721+00:00",
+      "scoring_version": 2,
+      "total": 34.5,
+      "qualite": 33,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 6.5,
+      "bonus_malus": -5.0
     }
   ],
   "PROS": [
@@ -645,11 +745,31 @@
       "resilience": 0.0,
       "heijunka": 6.78,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-03T19:34:23.982579+00:00",
+      "scoring_version": 2,
+      "total": 15.81,
+      "qualite": 18.0,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 7.81,
+      "bonus_malus": -10.0
     }
   ],
   "Le plus beau macon de France... et les autres": [
     {
       "ts": "2026-12-03T19:24:32.455049+00:00",
+      "scoring_version": 2,
+      "total": 24.64,
+      "qualite": 23.0,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.14,
+      "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-03T19:34:28.575595+00:00",
       "scoring_version": 2,
       "total": 24.64,
       "qualite": 23.0,
@@ -669,11 +789,31 @@
       "resilience": 2.5,
       "heijunka": 9.14,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-03T19:34:32.616776+00:00",
+      "scoring_version": 2,
+      "total": 24.64,
+      "qualite": 23.0,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.14,
+      "bonus_malus": -10.0
     }
   ],
   "1 of 1's": [
     {
       "ts": "2026-12-03T19:24:41.716257+00:00",
+      "scoring_version": 2,
+      "total": 26.07,
+      "qualite": 21.07,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 10.0,
+      "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-03T19:34:37.373661+00:00",
       "scoring_version": 2,
       "total": 26.07,
       "qualite": 21.07,
@@ -693,6 +833,16 @@
       "resilience": 0.0,
       "heijunka": 10.0,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-03T19:34:41.781155+00:00",
+      "scoring_version": 2,
+      "total": 16.68,
+      "qualite": 15.0,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 9.18,
+      "bonus_malus": -10.0
     }
   ],
   "Et puis thonpy": [
@@ -705,11 +855,31 @@
       "resilience": 0.0,
       "heijunka": 10.0,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-03T19:34:55.599457+00:00",
+      "scoring_version": 2,
+      "total": 0.0,
+      "qualite": 0,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 10.0,
+      "bonus_malus": -10.0
     }
   ],
   "kurkkumopo": [
     {
       "ts": "2026-12-03T19:25:03.423388+00:00",
+      "scoring_version": 2,
+      "total": 55.0,
+      "qualite": 55,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": -0.0,
+      "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-03T19:34:59.383220+00:00",
       "scoring_version": 2,
       "total": 55.0,
       "qualite": 55,
