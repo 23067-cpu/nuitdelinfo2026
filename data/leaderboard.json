@@ -2,16 +2,16 @@
   {
     "team": "X-Mind",
     "repo": "ghassenellili/ndi-2026-toyota-tps",
-    "score": 62.5,
+    "score": 57.5,
     "breakdown": {
       "qualite": 60,
       "pente": 0.0,
       "resilience": 2.5,
       "heijunka": 0.0,
-      "bonus_malus": 0.0
+      "bonus_malus": -5.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T13:49:09.572121+00:00",
+    "timestamp": "2026-12-03T15:12:44.520682+00:00",
     "details": {
       "measures": {
         "coverage": "100.0",
@@ -61,16 +61,16 @@
   {
     "team": "Amadeus",
     "repo": "amadeus-squad/defi-principal",
-    "score": 55.5,
+    "score": 50.5,
     "breakdown": {
       "qualite": 53,
       "pente": 0.0,
       "resilience": 2.5,
       "heijunka": 0.0,
-      "bonus_malus": 0.0
+      "bonus_malus": -5.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T13:49:15.562170+00:00",
+    "timestamp": "2026-12-03T15:12:48.852035+00:00",
     "details": {
       "measures": {
         "coverage": "100.0",
@@ -120,16 +120,16 @@
   {
     "team": "hardCoded",
     "repo": "hamdi-glissa/TOYOTA-project",
-    "score": 8.0,
+    "score": 3.0,
     "breakdown": {
       "qualite": 18,
       "pente": 0.0,
       "resilience": 0.0,
       "heijunka": 0.0,
-      "bonus_malus": -10.0
+      "bonus_malus": -15.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T13:49:19.777402+00:00",
+    "timestamp": "2026-12-03T15:12:52.410230+00:00",
     "details": {
       "measures": {
         "code_smells": "0",
@@ -187,7 +187,7 @@
       "bonus_malus": -5.0
     },
     "eligible": false,
-    "timestamp": "2026-12-03T13:49:22.255769+00:00",
+    "timestamp": "2026-12-03T15:12:54.362920+00:00",
     "details": {
       "measures": {},
       "commits": 0,

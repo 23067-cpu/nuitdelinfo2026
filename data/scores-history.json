@@ -395,6 +395,16 @@
       "resilience": 2.5,
       "heijunka": 0.0,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-03T15:12:44.520672+00:00",
+      "scoring_version": 2,
+      "total": 57.5,
+      "qualite": 60,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 0.0,
+      "bonus_malus": -5.0
     }
   ],
   "hardCoded": [
@@ -437,6 +447,16 @@
       "resilience": 0.0,
       "heijunka": 0.0,
       "bonus_malus": -10.0
+    },
+    {
+      "ts": "2026-12-03T15:12:52.410220+00:00",
+      "scoring_version": 2,
+      "total": 3.0,
+      "qualite": 18,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 0.0,
+      "bonus_malus": -15.0
     }
   ],
   "Amadeus": [
@@ -459,6 +479,16 @@
       "resilience": 2.5,
       "heijunka": 0.0,
       "bonus_malus": 0.0
+    },
+    {
+      "ts": "2026-12-03T15:12:48.852026+00:00",
+      "scoring_version": 2,
+      "total": 50.5,
+      "qualite": 53,
+      "pente": 0.0,
+      "resilience": 2.5,
+      "heijunka": 0.0,
+      "bonus_malus": -5.0
     }
   ],
   "LUCIA CAMINOS": [
@@ -474,6 +504,16 @@
     },
     {
       "ts": "2026-12-03T13:49:22.255762+00:00",
+      "scoring_version": 2,
+      "total": -5.0,
+      "qualite": 0,
+      "pente": 0.0,
+      "resilience": 0.0,
+      "heijunka": 0.0,
+      "bonus_malus": -5.0
+    },
+    {
+      "ts": "2026-12-03T15:12:54.362913+00:00",
       "scoring_version": 2,
       "total": -5.0,
       "qualite": 0,
