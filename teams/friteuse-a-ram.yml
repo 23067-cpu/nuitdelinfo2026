@@ -1,0 +1,26 @@
+# Équipe : Friteuse a RAM
+# Repo   : EweezOff/friteuse-a-ram-musee
+team-name: "Friteuse a RAM"
+repo: "EweezOff/friteuse-a-ram-musee"
+identity-hash: "32289852cbc1f81f8fb2f24722652f6b7cb48331e7cc27a472e9e2077aa7be24"
+sonar-org: "eweezoff"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "Friteuse a RAM"
+      identity-hash: "32289852cbc1f81f8fb2f24722652f6b7cb48331e7cc27a472e9e2077aa7be24"
+      sonar-org: "eweezoff"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
