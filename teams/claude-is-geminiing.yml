@@ -1,0 +1,26 @@
+# Équipe : Claude is geminiing
+# Repo   : MaxenceLAURENCE/nuit_info_2026
+team-name: "Claude is geminiing"
+repo: "MaxenceLAURENCE/nuit_info_2026"
+identity-hash: "024039968bd4281bb58e7efebc4135f9343c832f2775b499f1889c43c59479e2"
+sonar-org: "49466748329c637f110a8c24c42562fc1d5f5a45"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "Claude is geminiing"
+      identity-hash: "024039968bd4281bb58e7efebc4135f9343c832f2775b499f1889c43c59479e2"
+      sonar-org: "49466748329c637f110a8c24c42562fc1d5f5a45"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
