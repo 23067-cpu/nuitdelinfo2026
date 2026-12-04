@@ -1,0 +1,26 @@
+# Équipe : EPI&CoAuthoredByClodeOpus5.5
+# Repo   : LeClownBozo-set/Nuit-du-goon-2026
+team-name: "EPI&CoAuthoredByClodeOpus5.5"
+repo: "LeClownBozo-set/Nuit-du-goon-2026"
+identity-hash: "1d8a7d6d94b91d27ecd282197155109b6ddae6d5c8b1dafdae73a0ddc1019ea2"
+sonar-org: "leclownbozo-set"
+
+# === FICHIER D'APPEL — ne pas modifier ===
+name: "TPS Challenge — Appel de l'usine qualité"
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  tps-challenge:
+    uses: Haingue/nuitdelinfo2026/.github/workflows/quality.yml@v1
+    with:
+      team-name: "EPI&CoAuthoredByClodeOpus5.5"
+      identity-hash: "1d8a7d6d94b91d27ecd282197155109b6ddae6d5c8b1dafdae73a0ddc1019ea2"
+      sonar-org: "leclownbozo-set"
+    secrets:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+# === FIN DU FICHIER D'APPEL ===
