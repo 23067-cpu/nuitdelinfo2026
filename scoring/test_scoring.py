@@ -317,9 +317,31 @@ class PenteScoreTests(unittest.TestCase):
         # seule la qualite : 8 pts
         self.assertEqual(scoring.pente_score(archive, current), 8.0)
 
-    def test_zero_reference_debt_cannot_score(self):
+    def test_zero_debt_maintained_scores_its_weight(self):
         archive = [{'qualite': 30, 'dette': 0, 'sonar_ok': True}]
         current = {'qualite': 30, 'dette': 0}
+        # dette nulle dès le premier scan et maintenue : objectif atteint (3)
+        self.assertEqual(scoring.pente_score(archive, current), 3.0)
+
+    def test_zero_debt_that_reappears_scores_zero(self):
+        archive = [{'qualite': 30, 'dette': 0, 'sonar_ok': True}]
+        current = {'qualite': 30, 'dette': 15}
+        self.assertEqual(scoring.pente_score(archive, current), 0.0)
+
+    def test_maximum_from_first_scan_and_maintained_scores_full(self):
+        archive = [{'qualite': 60, 'couverture': 96.9, 'dette': 0,
+                    'code_smells': 0, 'lignes': 1000, 'sonar_ok': True}]
+        current = {'qualite': 60, 'couverture': 97.0, 'dette': 0,
+                   'code_smells': 0, 'lignes': 2000}
+        # qualite 8 + couv 4 + dette 3 + smells 3 + lignes 2 = 20
+        self.assertEqual(scoring.pente_score(archive, current), 20.0)
+
+    def test_maximum_lost_falls_back_to_progression(self):
+        archive = [{'qualite': 60, 'couverture': 96.9, 'dette': 0,
+                    'code_smells': 0, 'lignes': 1000, 'sonar_ok': True}]
+        current = {'qualite': 40, 'couverture': 50.0, 'dette': 30,
+                   'code_smells': 4, 'lignes': 1000}
+        # tout s'est dégradé : aucun point (la ligne ne doit pas se dégrader)
         self.assertEqual(scoring.pente_score(archive, current), 0.0)
 
     def test_score_team_ignores_registration_snapshot_without_scan(self):
@@ -348,8 +370,9 @@ class PenteScoreTests(unittest.TestCase):
             score, details = scoring.score_team(self.team, cfg)
         # qualite = 20+15+10+10+5 = 60
         self.assertEqual(score.quality, 60)
-        # qualite (60-21)/30*8=8 (cap) | lignes (2000-500)/1000*2=2 | reste 0
-        self.assertEqual(score.pente, 10.0)
+        # qualite (60-21)/30*8=8 (cap) | couverture 60 % maintenue = 4
+        # dette 0 maintenue = 3 | smells 0 maintenus = 3 | lignes +1500 = 2
+        self.assertEqual(score.pente, 20.0)
         self.assertTrue(details['sonar_ok'])
         self.assertEqual(details['progression'], {
             'qualite': 60, 'couverture': 60.0, 'dette': 0.0,

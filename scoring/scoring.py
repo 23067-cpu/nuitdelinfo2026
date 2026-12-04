@@ -57,6 +57,7 @@ PENTE_WEIGHTS = {               # répartition des 20 pts par critère de progre
     "code_smells": 3.0,         # code smells éliminés, en relatif
     "lignes": 2.0,              # lignes de code ajoutées (croissance ncloc)
 }
+QUALITY_MAX_POINTS = 60.0       # plafond de la composante qualité
 PENTE_QUALITY_GAIN_FULL = 30.0  # gain de qualite donnant les 8 pts "qualite"
 PENTE_LINES_FULL = 1000.0       # lignes ajoutées donnant les 2 pts "lignes"
 
@@ -312,17 +313,31 @@ def quality_breakdown(measures: dict, gate_current: bool,
     }
 
 
-def _progression_ratio(current, reference, full_scale: float) -> float:
-    """Progression 0..1 d'une métrique croissante (current vs reference)."""
+def _progression_ratio(current, reference, full_scale: float,
+                       ceiling: Optional[float] = None) -> float:
+    """Progression 0..1 d'une métrique croissante (current vs reference).
+
+    Si la référence atteint déjà le plafond (ceiling) et que la mesure
+    courante s'y maintient, l'objectif est atteint : ratio 1. Une équipe
+    qui se dégrade retombe sur le calcul normal (Jidoka préservé).
+    """
     if current is None or reference is None:
         return 0.0
+    if ceiling is not None and reference >= ceiling and current >= ceiling:
+        return 1.0
     return min(max((current - reference) / full_scale, 0.0), 1.0)
 
 
 def _reduction_ratio(current, reference) -> float:
-    """Réduction relative 0..1 d'une métrique à faire baisser (dette, smells)."""
-    if current is None or reference is None or reference <= 0:
+    """Réduction relative 0..1 d'une métrique à faire baisser (dette, smells).
+
+    Une référence déjà à zéro maintenue à zéro est un objectif atteint
+    (ratio 1) ; toute réapparition de dette ou de smell vaut 0.
+    """
+    if current is None or reference is None:
         return 0.0
+    if reference <= 0:
+        return 1.0 if current <= 0 else 0.0
     return min(max((reference - current) / reference, 0.0), 1.0)
 
 
@@ -344,9 +359,11 @@ def pente_score(archive: list[dict], current: dict) -> float:
         return 0.0
     points = 0.0
     points += PENTE_WEIGHTS["qualite"] * _progression_ratio(
-        current.get("qualite"), reference.get("qualite"), PENTE_QUALITY_GAIN_FULL)
+        current.get("qualite"), reference.get("qualite"), PENTE_QUALITY_GAIN_FULL,
+        ceiling=QUALITY_MAX_POINTS)
     points += PENTE_WEIGHTS["couverture"] * _progression_ratio(
-        current.get("couverture"), reference.get("couverture"), COVERAGE_TARGET)
+        current.get("couverture"), reference.get("couverture"), COVERAGE_TARGET,
+        ceiling=COVERAGE_TARGET)
     points += PENTE_WEIGHTS["dette"] * _reduction_ratio(
         current.get("dette"), reference.get("dette"))
     points += PENTE_WEIGHTS["code_smells"] * _reduction_ratio(
